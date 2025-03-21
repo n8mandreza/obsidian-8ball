@@ -1,13 +1,32 @@
 body {
-	--radius-s: 0px;
-	--radius-m: 0px;
-	--radius-l: 0px;
-	--input-radius: 0px;
-	--tab-radius-active: 0px;
-	--checkbox-radius: 0px;
-	--toggle-radius: 0px;
-	--toggle-thumb-radius: 0px;
-	--slider-thumb-radius: 0px;
+	--border-width: .33px;
+	--radius-s: 4px;
+	--radius-m: 8px;
+	--radius-l: 12px;
+	--input-radius: 8px;
+	--tab-radius-active: 6px 6px 0 0;
+	--checkbox-radius: 4px;
+	--toggle-radius: 12px;
+	--toggle-thumb-radius: 8px;
+	--slider-thumb-radius: 8px;
+	--font-interface-theme: "SF Pro", "Inter", -apple-system, sans-serif;
+	--font-text-theme: "SF Pro", "Inter", -apple-system, sans-serif;
+	--font-monospace-theme: "SF Mono", monospace;
+	--heading-spacing: 1.5rem;
+	--h1-weight: 600;
+	--h1-size: 1.75rem;
+	--h2-size: 1.5rem;
+	--h3-size: 1.3rem;
+	--h4-size: 1.125rem;
+	--h5-size: 1rem;
+	--h6-size: 0.875rem;
+	--callout-padding: 1rem 1rem 0;
+	--callout-radius: 12px;
+	/* --code-radius: 12px */
+	--link-decoration: none;
+	--link-decoration-hover: none;
+	--link-external-decoration: none;
+	--link-external-decoration-hover: none;
 }
 
 .workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
@@ -31,4 +50,38 @@ svg * {
 
 .menu-separator {
 	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
+}
+
+.markdown-rendered code {
+	border-radius: var(--radius-s);
+}
+
+.markdown-rendered pre {
+	border-radius: var(--radius-l);
+}
+
+.theme-dark {
+	--background-primary: #181818;
+	--background-primary-alt: #303030;
+	--background-secondary: #141819;
+	--background-secondary-alt: #293232;
+
+	--text-normal: #f2f2f2;
+	--text-muted: #AAAAAA;
+	--text-faint: #919191;
+
+	--code-background: #293232;
+}
+
+.theme-light {
+	--background-primary: #f2f2f2;
+	--background-primary-alt: #e6e6e6;
+	--background-secondary: #DCE0D9;
+	--background-secondary-alt: #BDC7BA;
+
+	--text-normal: #0A0C0D;
+	--text-muted: #141819;
+	--text-faint: #293232;
+
+	--code-background: #BDC7BA;
 }
