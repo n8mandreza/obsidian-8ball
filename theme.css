@@ -1,87 +1,1444 @@
-body {
-	--border-width: .33px;
-	--radius-s: 4px;
-	--radius-m: 8px;
-	--radius-l: 12px;
-	--input-radius: 8px;
-	--tab-radius-active: 6px 6px 0 0;
-	--checkbox-radius: 4px;
-	--toggle-radius: 12px;
-	--toggle-thumb-radius: 8px;
-	--slider-thumb-radius: 8px;
-	--font-interface-theme: "SF Pro", "Inter", -apple-system, sans-serif;
-	--font-text-theme: "SF Pro", "Inter", -apple-system, sans-serif;
-	--font-monospace-theme: "SF Mono", monospace;
-	--heading-spacing: 1.5rem;
-	--h1-weight: 600;
-	--h1-size: 1.75rem;
-	--h2-size: 1.5rem;
-	--h3-size: 1.3rem;
-	--h4-size: 1.125rem;
-	--h5-size: 1rem;
-	--h6-size: 0.875rem;
-	--callout-padding: 1rem 1rem 0;
-	--callout-radius: 12px;
-	/* --code-radius: 12px */
-	--link-decoration: none;
-	--link-decoration-hover: none;
-	--link-external-decoration: none;
-	--link-external-decoration-hover: none;
+/* GENERATED FROM tokens/tokens.json + obsidian/base.css — DO NOT EDIT DIRECTLY */
+/*
+ * @n8mandreza/8ball — Obsidian Theme
+ *
+ * Self-contained single-file theme bundle for Obsidian.
+ * Tier 1 primitives live on :root; Tier 2 semantic tokens bind to .theme-light / .theme-dark.
+ */
+
+:root {
+  --eb-white: #ffffff;
+  --eb-white-rgb: 255, 255, 255;
+  --eb-black: #000000;
+  --eb-black-rgb: 0, 0, 0;
+
+  /* Alabaster (Unified Neutral Scale) */
+  --eb-alabaster-50: #ebede9;
+  --eb-alabaster-50-rgb: 235, 237, 233;
+  --eb-alabaster-100: #dce0d9;
+  --eb-alabaster-100-rgb: 220, 224, 217;
+  --eb-alabaster-200: #bdc7ba;
+  --eb-alabaster-200-rgb: 189, 199, 186;
+  --eb-alabaster-300: #9dae9d;
+  --eb-alabaster-300-rgb: 157, 174, 157;
+  --eb-alabaster-400: #829686;
+  --eb-alabaster-400-rgb: 130, 150, 134;
+  --eb-alabaster-500: #6a7d71;
+  --eb-alabaster-500-rgb: 106, 125, 113;
+  --eb-alabaster-600: #53645d;
+  --eb-alabaster-600-rgb: 83, 100, 93;
+  --eb-alabaster-700: #3e4b48;
+  --eb-alabaster-700-rgb: 62, 75, 72;
+  --eb-alabaster-800: #293232;
+  --eb-alabaster-800-rgb: 41, 50, 50;
+  --eb-alabaster-850: #1e2525;
+  --eb-alabaster-850-rgb: 30, 37, 37;
+  --eb-alabaster-900: #141819;
+  --eb-alabaster-900-rgb: 20, 24, 25;
+  --eb-alabaster-950: #0a0c0d;
+  --eb-alabaster-950-rgb: 10, 12, 13;
+
+  /* Grey (Utility Achromatic Scale) */
+  --eb-grey-50: #e6e6e6;
+  --eb-grey-50-rgb: 230, 230, 230;
+  --eb-grey-100: #dadada;
+  --eb-grey-100-rgb: 218, 218, 218;
+  --eb-grey-200: #c2c2c2;
+  --eb-grey-200-rgb: 194, 194, 194;
+  --eb-grey-300: #aaaaaa;
+  --eb-grey-300-rgb: 170, 170, 170;
+  --eb-grey-400: #919191;
+  --eb-grey-400-rgb: 145, 145, 145;
+  --eb-grey-500: #797979;
+  --eb-grey-500-rgb: 121, 121, 121;
+  --eb-grey-600: #616161;
+  --eb-grey-600-rgb: 97, 97, 97;
+  --eb-grey-700: #494949;
+  --eb-grey-700-rgb: 73, 73, 73;
+  --eb-grey-800: #303030;
+  --eb-grey-800-rgb: 48, 48, 48;
+  --eb-grey-850: #242424;
+  --eb-grey-850-rgb: 36, 36, 36;
+  --eb-grey-900: #181818;
+  --eb-grey-900-rgb: 24, 24, 24;
+  --eb-grey-950: #0c0c0c;
+  --eb-grey-950-rgb: 12, 12, 12;
+
+  /* Orange (Warning Scale) */
+  --eb-orange-50: #fdede0;
+  --eb-orange-50-rgb: 253, 237, 224;
+  --eb-orange-100: #fadabf;
+  --eb-orange-100-rgb: 250, 218, 191;
+  --eb-orange-200: #f2b482;
+  --eb-orange-200-rgb: 242, 180, 130;
+  --eb-orange-300: #e6924d;
+  --eb-orange-300-rgb: 230, 146, 77;
+  --eb-orange-400: #d57324;
+  --eb-orange-400-rgb: 213, 115, 36;
+  --eb-orange-500: #be5907;
+  --eb-orange-500-rgb: 190, 89, 7;
+  --eb-orange-600: #a04800;
+  --eb-orange-600-rgb: 160, 72, 0;
+  --eb-orange-700: #7b3700;
+  --eb-orange-700-rgb: 123, 55, 0;
+  --eb-orange-800: #512500;
+  --eb-orange-800-rgb: 81, 37, 0;
+  --eb-orange-850: #3b1b00;
+  --eb-orange-850-rgb: 59, 27, 0;
+  --eb-orange-900: #271200;
+  --eb-orange-900-rgb: 39, 18, 0;
+  --eb-orange-950: #140900;
+  --eb-orange-950-rgb: 20, 9, 0;
+
+  /* Electric Lime (Unified Brand Accent Scale) */
+  --eb-lime-50: #f7ffe0;
+  --eb-lime-50-rgb: 247, 255, 224;
+  --eb-lime-100: #eefec0;
+  --eb-lime-100-rgb: 238, 254, 192;
+  --eb-lime-200: #e4ff88;
+  --eb-lime-200-rgb: 228, 255, 136;
+  --eb-lime-300: #dcff50;
+  --eb-lime-300-rgb: 220, 255, 80;
+  --eb-lime-400: #c0e62e;
+  --eb-lime-400-rgb: 192, 230, 46;
+  --eb-lime-500: #98ba14;
+  --eb-lime-500-rgb: 152, 186, 20;
+  --eb-lime-600: #6f8a08;
+  --eb-lime-600-rgb: 111, 138, 8;
+  --eb-lime-700: #4d6104;
+  --eb-lime-700-rgb: 77, 97, 4;
+  --eb-lime-800: #394804;
+  --eb-lime-800-rgb: 57, 72, 4;
+  --eb-lime-850: #303d04;
+  --eb-lime-850-rgb: 48, 61, 4;
+  --eb-lime-900: #283304;
+  --eb-lime-900-rgb: 40, 51, 4;
+  --eb-lime-950: #141a02;
+  --eb-lime-950-rgb: 20, 26, 2;
+
+  /* Red (Danger Scale) */
+  --eb-red-50: #fef2f2;
+  --eb-red-50-rgb: 254, 242, 242;
+  --eb-red-100: #fee2e2;
+  --eb-red-100-rgb: 254, 226, 226;
+  --eb-red-200: #fecaca;
+  --eb-red-200-rgb: 254, 202, 202;
+  --eb-red-300: #fca5a5;
+  --eb-red-300-rgb: 252, 165, 165;
+  --eb-red-400: #f87171;
+  --eb-red-400-rgb: 248, 113, 113;
+  --eb-red-500: #ef4444;
+  --eb-red-500-rgb: 239, 68, 68;
+  --eb-red-600: #dc2626;
+  --eb-red-600-rgb: 220, 38, 38;
+  --eb-red-700: #b91c1c;
+  --eb-red-700-rgb: 185, 28, 28;
+  --eb-red-800: #991b1b;
+  --eb-red-800-rgb: 153, 27, 27;
+  --eb-red-850: #8c1c1c;
+  --eb-red-850-rgb: 140, 28, 28;
+  --eb-red-900: #7f1d1d;
+  --eb-red-900-rgb: 127, 29, 29;
+  --eb-red-950: #450a0a;
+  --eb-red-950-rgb: 69, 10, 10;
+
+  /* Green (Success Scale) */
+  --eb-green-50: #eefcee;
+  --eb-green-50-rgb: 238, 252, 238;
+  --eb-green-100: #d5f6d6;
+  --eb-green-100-rgb: 213, 246, 214;
+  --eb-green-200: #afeeb1;
+  --eb-green-200-rgb: 175, 238, 177;
+  --eb-green-300: #78e27e;
+  --eb-green-300-rgb: 120, 226, 126;
+  --eb-green-400: #41d248;
+  --eb-green-400-rgb: 65, 210, 72;
+  --eb-green-500: #24b22e;
+  --eb-green-500-rgb: 36, 178, 46;
+  --eb-green-600: #1a9324;
+  --eb-green-600-rgb: 26, 147, 36;
+  --eb-green-700: #177320;
+  --eb-green-700-rgb: 23, 115, 32;
+  --eb-green-800: #165a1d;
+  --eb-green-800-rgb: 22, 90, 29;
+  --eb-green-850: #15511c;
+  --eb-green-850-rgb: 21, 81, 28;
+  --eb-green-900: #14481a;
+  --eb-green-900-rgb: 20, 72, 26;
+  --eb-green-950: #092a0d;
+  --eb-green-950-rgb: 9, 42, 13;
+
+  /* Blue (Info & Note Scale) */
+  --eb-blue-50: #eff6ff;
+  --eb-blue-50-rgb: 239, 246, 255;
+  --eb-blue-100: #dbeafe;
+  --eb-blue-100-rgb: 219, 234, 254;
+  --eb-blue-200: #bfdbfe;
+  --eb-blue-200-rgb: 191, 219, 254;
+  --eb-blue-300: #93c5fd;
+  --eb-blue-300-rgb: 147, 197, 253;
+  --eb-blue-400: #60a5fa;
+  --eb-blue-400-rgb: 96, 165, 250;
+  --eb-blue-500: #3b82f6;
+  --eb-blue-500-rgb: 59, 130, 246;
+  --eb-blue-600: #2563eb;
+  --eb-blue-600-rgb: 37, 99, 235;
+  --eb-blue-700: #1d4ed8;
+  --eb-blue-700-rgb: 29, 78, 216;
+  --eb-blue-800: #1e40af;
+  --eb-blue-800-rgb: 30, 64, 175;
+  --eb-blue-850: #1a378e;
+  --eb-blue-850-rgb: 26, 55, 142;
+  --eb-blue-900: #172e6e;
+  --eb-blue-900-rgb: 23, 46, 110;
+  --eb-blue-950: #0c1a40;
+  --eb-blue-950-rgb: 12, 26, 64;
+
+  /* Cyan (Tip & Abstract Scale) */
+  --eb-cyan-50: #ecfeff;
+  --eb-cyan-50-rgb: 236, 254, 255;
+  --eb-cyan-100: #cffafe;
+  --eb-cyan-100-rgb: 207, 250, 254;
+  --eb-cyan-200: #a5f3fc;
+  --eb-cyan-200-rgb: 165, 243, 252;
+  --eb-cyan-300: #67e8f9;
+  --eb-cyan-300-rgb: 103, 232, 249;
+  --eb-cyan-400: #22d3ee;
+  --eb-cyan-400-rgb: 34, 211, 238;
+  --eb-cyan-500: #06b6d4;
+  --eb-cyan-500-rgb: 6, 182, 212;
+  --eb-cyan-600: #0891b2;
+  --eb-cyan-600-rgb: 8, 145, 178;
+  --eb-cyan-700: #0e7490;
+  --eb-cyan-700-rgb: 14, 116, 144;
+  --eb-cyan-800: #155e75;
+  --eb-cyan-800-rgb: 21, 94, 117;
+  --eb-cyan-850: #165267;
+  --eb-cyan-850-rgb: 22, 82, 103;
+  --eb-cyan-900: #164659;
+  --eb-cyan-900-rgb: 22, 70, 89;
+  --eb-cyan-950: #082936;
+  --eb-cyan-950-rgb: 8, 41, 54;
+
+  /* Purple (Example & Editorial Scale) */
+  --eb-purple-50: #f5f3ff;
+  --eb-purple-50-rgb: 245, 243, 255;
+  --eb-purple-100: #ede9fe;
+  --eb-purple-100-rgb: 237, 233, 254;
+  --eb-purple-200: #ddd6fe;
+  --eb-purple-200-rgb: 221, 214, 254;
+  --eb-purple-300: #c4b5fd;
+  --eb-purple-300-rgb: 196, 181, 253;
+  --eb-purple-400: #a78bfa;
+  --eb-purple-400-rgb: 167, 139, 250;
+  --eb-purple-500: #8b5cf6;
+  --eb-purple-500-rgb: 139, 92, 246;
+  --eb-purple-600: #7c3aed;
+  --eb-purple-600-rgb: 124, 58, 237;
+  --eb-purple-700: #6d28d9;
+  --eb-purple-700-rgb: 109, 40, 217;
+  --eb-purple-800: #5b21b6;
+  --eb-purple-800-rgb: 91, 33, 182;
+  --eb-purple-850: #4d1d99;
+  --eb-purple-850-rgb: 77, 29, 153;
+  --eb-purple-900: #3f197d;
+  --eb-purple-900-rgb: 63, 25, 125;
+  --eb-purple-950: #1f0c42;
+  --eb-purple-950-rgb: 31, 12, 66;
+
+  /* Typography Stacks (overridable in Obsidian Appearance settings) */
+  --eb-font-display: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --eb-font-body: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --eb-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing Scale */
+  --eb-spacing-xxs: 2px;
+  --eb-spacing-xs: 4px;
+  --eb-spacing-sm: 8px;
+  --eb-spacing-md: 12px;
+  --eb-spacing-lg: 16px;
+  --eb-spacing-xl: 20px;
+  --eb-spacing-xxl: 24px;
+  --eb-spacing-cardPadding: 28px;
+  --eb-spacing-xxxl: 32px;
+  --eb-spacing-huge: 48px;
+
+  /* Radius Scale */
+  --eb-radius-xs: 0.25rem;
+  --eb-radius-sm: 0.5rem;
+  --eb-radius-md: 0.75rem;
+  --eb-radius-lg: 1rem;
+  --eb-radius-xl: 1.25rem;
+  --eb-radius-xxl: 1.5rem;
+  --eb-radius-xxxl: 1.75rem;
+  --eb-radius-full: 9999px;
+
+  /* Z-Index Scale */
+  --eb-z-sticky: 20;
+  --eb-z-nav: 30;
+  --eb-z-drawer: 40;
+  --eb-z-overlay: 40;
+  --eb-z-popover: 50;
+  --eb-z-toast: 60;
+  --eb-z-skip: 70;
+
+  /* Motion — Physics-Based Spring Curves */
+  --eb-ease-spring-snappy: linear(0, 0.0048 1%, 0.0274 2.4%, 0.095 4.8%, 0.1854 7.1%, 0.5231 15.2%, 0.6257 18.1%, 0.7135 21%, 0.7864 23.8%, 0.8451 26.7%, 0.8912 29.5%, 0.9314 32.9%, 0.9599 36.2%, 0.9814 40%, 0.9956 44.3%, 1.0033 49%, 1.0062 57.6%, 1.0014 80%, 1);
+  --eb-duration-spring-snappy: 420ms;
+  --eb-ease-spring-smooth: linear(0, 0.0054 1.4%, 0.0203 2.8%, 0.0518 4.7%, 0.0931 6.5%, 0.1803 9.8%, 0.4786 20%, 0.5739 23.7%, 0.6571 27.4%, 0.7198 30.7%, 0.7734 34%, 0.8243 37.7%, 0.8656 41.4%, 0.9055 46%, 0.9349 50.7%, 0.958 55.8%, 0.9759 61.9%, 0.9883 68.8%, 0.9956 76.7%, 0.9995 87.4%, 1);
+  --eb-duration-spring-smooth: 430ms;
+  --eb-ease-spring-card: linear(0, 0.0055 1.1%, 0.0207 2.2%, 0.0531 3.6%, 0.0964 5.1%, 0.1891 7.6%, 0.5428 16.4%, 0.6447 19.3%, 0.7323 22.2%, 0.8053 25.1%, 0.8642 28%, 0.9103 30.9%, 0.949 34.2%, 0.9762 37.5%, 0.9943 40.7%, 1.0074 44.7%, 1.0138 49.1%, 1.0145 56.4%, 1.002 81.1%, 1);
+  --eb-duration-spring-card: 550ms;
+  --eb-ease-spring-bounce: linear(0, 0.0055 0.9%, 0.0278 2.2%, 0.0638 3.4%, 0.1102 4.7%, 0.5749 14.4%, 0.6796 16.9%, 0.769 19.4%, 0.8424 21.9%, 0.9007 24.4%, 0.9498 27.2%, 0.9842 30%, 1.0026 32.2%, 1.0164 34.7%, 1.0249 37.5%, 1.0283 40.6%, 1.0263 45%, 1.0088 58.4%, 1.0019 67.5%, 0.9993 78.8%, 1);
+  --eb-duration-spring-bounce: 640ms;
+
+  /* Motion — Non-Overshooting Eases */
+  --eb-ease-fade: cubic-bezier(0.22, 1, 0.36, 1);
+  --eb-duration-fade: 200ms;
+  --eb-ease-modal: cubic-bezier(0.22, 1, 0.36, 1);
+  --eb-duration-modal: 300ms;
 }
 
-.workspace-tab-header.is-active::before, .workspace-tab-header.is-active::after {
-	display: none;
-}
-
-svg * {
-	stroke-linecap: square;
-	stroke-linejoin: miter;
-	rx: 0;
-	ry: 0;
-}
-
-.menu {
-	padding: var(--size-2-1);
-}
-
-.menu-item {
-	padding: var(--size-4-1) var(--size-4-2);
-}
-
-.menu-separator {
-	margin: var(--size-2-1) calc(var(--size-2-1) * -1);
-}
-
-.markdown-rendered code {
-	border-radius: var(--radius-s);
-}
-
-.markdown-rendered pre {
-	border-radius: var(--radius-l);
-}
-
-.theme-dark {
-	--background-primary: #181818;
-	--background-primary-alt: #303030;
-	--background-secondary: #141819;
-	--background-secondary-alt: #293232;
-
-	--text-normal: #f2f2f2;
-	--text-muted: #AAAAAA;
-	--text-faint: #919191;
-
-	--code-background: #293232;
+@supports not (transition-timing-function: linear(0, 1)) {
+  :root {
+    --eb-ease-spring-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+    --eb-duration-spring-snappy: 200ms;
+    --eb-ease-spring-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    --eb-duration-spring-smooth: 280ms;
+    --eb-ease-spring-card: cubic-bezier(0.22, 1, 0.36, 1);
+    --eb-duration-spring-card: 280ms;
+    --eb-ease-spring-bounce: cubic-bezier(0.22, 1, 0.36, 1);
+    --eb-duration-spring-bounce: 280ms;
+  }
 }
 
 .theme-light {
-	--background-primary: #f2f2f2;
-	--background-primary-alt: #e6e6e6;
-	--background-secondary: #DCE0D9;
-	--background-secondary-alt: #BDC7BA;
+  color-scheme: light;
 
-	--text-normal: #0A0C0D;
-	--text-muted: #141819;
-	--text-faint: #293232;
+  /* Surfaces (monotonic elevation) */
+  --eb-surface-inset: var(--eb-alabaster-100);
+  --eb-surface-inset-rgb: 220, 224, 217;
+  --eb-surface-canvas: var(--eb-alabaster-50);
+  --eb-surface-canvas-rgb: 235, 237, 233;
+  --eb-surface-subtle: var(--eb-alabaster-100);
+  --eb-surface-subtle-rgb: 220, 224, 217;
+  --eb-surface-elevated: var(--eb-white);
+  --eb-surface-elevated-rgb: 255, 255, 255;
+  --eb-surface-emphasis: var(--eb-alabaster-800);
+  --eb-surface-emphasis-rgb: 41, 50, 50;
+  --eb-surface-indicator: var(--eb-alabaster-200);
+  --eb-surface-indicator-rgb: 189, 199, 186;
 
-	--code-background: #BDC7BA;
+  /* Glass Materials */
+  --eb-material-thin: color-mix(in srgb, var(--eb-white) 28%, transparent);
+  --eb-material-base: color-mix(in srgb, var(--eb-white) 40%, transparent);
+  --eb-material-thick: color-mix(in srgb, var(--eb-white) 54%, transparent);
+  --eb-material-elevated: color-mix(in srgb, var(--eb-white) 70%, transparent);
+
+  /* Foregrounds (WCAG AA >= 4.5:1 across canvas, subtle, and elevated) */
+  --eb-fg: var(--eb-alabaster-950);
+  --eb-fg-rgb: 10, 12, 13;
+  --eb-fg-muted: var(--eb-alabaster-700);
+  --eb-fg-muted-rgb: 62, 75, 72;
+  --eb-fg-subtle: var(--eb-alabaster-600);
+  --eb-fg-subtle-rgb: 83, 100, 93;
+  --eb-fg-on-emphasis: var(--eb-white);
+  --eb-fg-on-emphasis-rgb: 255, 255, 255;
+  --eb-fg-on-accent: var(--eb-white);
+  --eb-fg-on-accent-rgb: 255, 255, 255;
+
+  /* Borders */
+  --eb-border-default: var(--eb-alabaster-300);
+  --eb-border-default-rgb: 157, 174, 157;
+  --eb-border-muted: var(--eb-alabaster-200);
+  --eb-border-muted-rgb: 189, 199, 186;
+  --eb-border-subtle: var(--eb-alabaster-100);
+  --eb-border-subtle-rgb: 220, 224, 217;
+  --eb-image-outline: color-mix(in srgb, var(--eb-black) 10%, transparent);
+
+  /* Unified Accent, Highlight, Focus & Status */
+  --eb-accent: var(--eb-lime-700);
+  --eb-accent-rgb: 77, 97, 4;
+  --eb-accent-solid: var(--eb-lime-700);
+  --eb-accent-solid-rgb: 77, 97, 4;
+  --eb-accent-surface: var(--eb-lime-50);
+  --eb-accent-surface-rgb: 247, 255, 224;
+  --eb-highlight-fg: var(--eb-lime-700);
+  --eb-highlight-fg-rgb: 77, 97, 4;
+  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-400) 24%, transparent);
+  --eb-focus-ring: var(--eb-lime-700);
+  --eb-focus-ring-rgb: 77, 97, 4;
+  --eb-danger: var(--eb-red-800);
+  --eb-danger-rgb: 153, 27, 27;
+  --eb-danger-surface: var(--eb-red-200);
+  --eb-danger-surface-rgb: 254, 202, 202;
+  --eb-danger-border: var(--eb-red-300);
+  --eb-danger-border-rgb: 252, 165, 165;
+  --eb-success: var(--eb-green-800);
+  --eb-success-rgb: 22, 90, 29;
+  --eb-success-surface: var(--eb-green-200);
+  --eb-success-surface-rgb: 175, 238, 177;
+  --eb-warning: var(--eb-orange-700);
+  --eb-warning-rgb: 123, 55, 0;
+  --eb-warning-surface: var(--eb-orange-50);
+  --eb-warning-surface-rgb: 253, 237, 224;
+  --eb-info: var(--eb-blue-700);
+  --eb-info-rgb: 29, 78, 216;
+  --eb-info-surface: var(--eb-blue-100);
+  --eb-info-surface-rgb: 219, 234, 254;
+  --eb-tip: var(--eb-cyan-800);
+  --eb-tip-rgb: 21, 94, 117;
+  --eb-tip-surface: var(--eb-cyan-100);
+  --eb-tip-surface-rgb: 207, 250, 254;
+  --eb-example: var(--eb-purple-700);
+  --eb-example-rgb: 109, 40, 217;
+  --eb-example-surface: var(--eb-purple-100);
+  --eb-example-surface-rgb: 237, 233, 254;
+
+  /* Backdrop Scrim */
+  --eb-scrim: color-mix(in srgb, var(--eb-black) 24%, transparent);
+
+  /* Shadows */
+  --eb-shadow-sm: 0 1px 2px 0 color-mix(in srgb, var(--eb-alabaster-950) 8%, transparent);
+  --eb-shadow-md: 0 4px 12px -2px color-mix(in srgb, var(--eb-alabaster-950) 12%, transparent),
+    0 2px 4px -2px color-mix(in srgb, var(--eb-alabaster-950) 6%, transparent);
+  --eb-shadow-lg: 0 12px 28px -6px color-mix(in srgb, var(--eb-alabaster-950) 16%, transparent),
+    0 4px 10px -4px color-mix(in srgb, var(--eb-alabaster-950) 8%, transparent);
+  --eb-shadow-glass: 0 8px 24px -4px color-mix(in srgb, var(--eb-alabaster-950) 14%, transparent),
+    inset 0 1px 0 0 color-mix(in srgb, var(--eb-white) 50%, transparent);
+}
+
+body.theme-light {
+  --accent-h: 73 !important;
+  --accent-s: 92% !important;
+  --accent-l: 20% !important;
+  --color-accent-hsl: 73, 92%, 20% !important;
+}
+
+.theme-dark {
+  color-scheme: dark;
+
+  /* Surfaces (monotonic elevation) */
+  --eb-surface-inset: var(--eb-black);
+  --eb-surface-inset-rgb: 0, 0, 0;
+  --eb-surface-canvas: var(--eb-alabaster-950);
+  --eb-surface-canvas-rgb: 10, 12, 13;
+  --eb-surface-subtle: var(--eb-alabaster-900);
+  --eb-surface-subtle-rgb: 20, 24, 25;
+  --eb-surface-elevated: var(--eb-alabaster-850);
+  --eb-surface-elevated-rgb: 30, 37, 37;
+  --eb-surface-emphasis: var(--eb-alabaster-700);
+  --eb-surface-emphasis-rgb: 62, 75, 72;
+  --eb-surface-indicator: var(--eb-alabaster-800);
+  --eb-surface-indicator-rgb: 41, 50, 50;
+
+  /* Glass Materials */
+  --eb-material-thin: color-mix(in srgb, var(--eb-alabaster-850) 32%, transparent);
+  --eb-material-base: color-mix(in srgb, var(--eb-alabaster-850) 44%, transparent);
+  --eb-material-thick: color-mix(in srgb, var(--eb-alabaster-850) 58%, transparent);
+  --eb-material-elevated: color-mix(in srgb, var(--eb-alabaster-850) 72%, transparent);
+
+  /* Foregrounds (WCAG AA >= 4.5:1 across canvas, subtle, and elevated) */
+  --eb-fg: var(--eb-alabaster-100);
+  --eb-fg-rgb: 220, 224, 217;
+  --eb-fg-muted: var(--eb-alabaster-200);
+  --eb-fg-muted-rgb: 189, 199, 186;
+  --eb-fg-subtle: var(--eb-alabaster-300);
+  --eb-fg-subtle-rgb: 157, 174, 157;
+  --eb-fg-on-emphasis: var(--eb-white);
+  --eb-fg-on-emphasis-rgb: 255, 255, 255;
+  --eb-fg-on-accent: var(--eb-alabaster-950);
+  --eb-fg-on-accent-rgb: 10, 12, 13;
+
+  /* Borders */
+  --eb-border-default: var(--eb-alabaster-700);
+  --eb-border-default-rgb: 62, 75, 72;
+  --eb-border-muted: var(--eb-alabaster-800);
+  --eb-border-muted-rgb: 41, 50, 50;
+  --eb-border-subtle: var(--eb-alabaster-900);
+  --eb-border-subtle-rgb: 20, 24, 25;
+  --eb-image-outline: color-mix(in srgb, var(--eb-white) 10%, transparent);
+
+  /* Unified Accent, Highlight, Focus & Status */
+  --eb-accent: var(--eb-lime-300);
+  --eb-accent-rgb: 220, 255, 80;
+  --eb-accent-solid: var(--eb-lime-300);
+  --eb-accent-solid-rgb: 220, 255, 80;
+  --eb-accent-surface: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
+  --eb-highlight-fg: var(--eb-lime-300);
+  --eb-highlight-fg-rgb: 220, 255, 80;
+  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
+  --eb-focus-ring: var(--eb-lime-300);
+  --eb-focus-ring-rgb: 220, 255, 80;
+  --eb-danger: var(--eb-red-300);
+  --eb-danger-rgb: 252, 165, 165;
+  --eb-danger-surface: var(--eb-red-950);
+  --eb-danger-surface-rgb: 69, 10, 10;
+  --eb-danger-border: var(--eb-red-700);
+  --eb-danger-border-rgb: 185, 28, 28;
+  --eb-success: var(--eb-green-300);
+  --eb-success-rgb: 120, 226, 126;
+  --eb-success-surface: var(--eb-green-950);
+  --eb-success-surface-rgb: 9, 42, 13;
+  --eb-warning: var(--eb-orange-200);
+  --eb-warning-rgb: 242, 180, 130;
+  --eb-warning-surface: var(--eb-orange-950);
+  --eb-warning-surface-rgb: 20, 9, 0;
+  --eb-info: var(--eb-blue-300);
+  --eb-info-rgb: 147, 197, 253;
+  --eb-info-surface: var(--eb-blue-950);
+  --eb-info-surface-rgb: 12, 26, 64;
+  --eb-tip: var(--eb-cyan-300);
+  --eb-tip-rgb: 103, 232, 249;
+  --eb-tip-surface: var(--eb-cyan-950);
+  --eb-tip-surface-rgb: 8, 41, 54;
+  --eb-example: var(--eb-purple-300);
+  --eb-example-rgb: 196, 181, 253;
+  --eb-example-surface: var(--eb-purple-950);
+  --eb-example-surface-rgb: 31, 12, 66;
+
+  /* Backdrop Scrim */
+  --eb-scrim: color-mix(in srgb, var(--eb-black) 68%, transparent);
+
+  /* Shadows */
+  --eb-shadow-sm: 0 1px 2px 0 color-mix(in srgb, var(--eb-black) 36%, transparent);
+  --eb-shadow-md: 0 4px 14px -2px color-mix(in srgb, var(--eb-black) 48%, transparent),
+    0 2px 4px -2px color-mix(in srgb, var(--eb-black) 30%, transparent);
+  --eb-shadow-lg: 0 14px 32px -6px color-mix(in srgb, var(--eb-black) 60%, transparent),
+    0 4px 12px -4px color-mix(in srgb, var(--eb-black) 36%, transparent);
+  --eb-shadow-glass: 0 10px 28px -4px color-mix(in srgb, var(--eb-black) 55%, transparent),
+    inset 0 1px 0 0 color-mix(in srgb, var(--eb-white) 10%, transparent);
+}
+
+body.theme-dark {
+  --accent-h: 72 !important;
+  --accent-s: 100% !important;
+  --accent-l: 66% !important;
+  --color-accent-hsl: 72, 100%, 66% !important;
+}
+
+/*
+ * @n8mandreza/8ball — Obsidian Theme Layer
+ * Zero raw hex, rgb(), rgba(), or hsl() literals.
+ * All colors, materials, radii, spacing, and motion bind to --eb-* tokens.
+ */
+
+/* ---------------------------------------------------------------------------
+ * 1. Base Layout, Typography Scale, Spacing, Radii & Motion
+ * --------------------------------------------------------------------------- */
+body {
+  /* Fonts (respects user-configured proprietary font overrides in appearance.json) */
+  --font-interface-theme: var(--eb-font-body);
+  --font-text-theme: var(--eb-font-body);
+  --font-monospace-theme: var(--eb-font-mono);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+
+  /* Canonical 8ball Type Scale */
+  --inline-title-size: 2.25rem;
+  --inline-title-weight: 700;
+  --inline-title-line-height: 1.15;
+
+  --h1-size: 1.5rem;
+  --h1-weight: 700;
+  --h1-line-height: 1.25;
+
+  --h2-size: 1.25rem;
+  --h2-weight: 600;
+  --h2-line-height: 1.3;
+
+  --h3-size: 1.125rem;
+  --h3-weight: 600;
+  --h3-line-height: 1.35;
+
+  --h4-size: 1rem;
+  --h4-weight: 600;
+  --h4-line-height: 1.4;
+
+  --h5-size: 0.875rem;
+  --h5-weight: 600;
+  --h5-line-height: 1.45;
+
+  --h6-size: 0.75rem;
+  --h6-weight: 600;
+  --h6-line-height: 1.45;
+  --h6-color: var(--eb-fg-muted);
+
+  --font-ui-large: 1rem;
+  --font-ui-medium: 0.875rem;
+  --font-ui-small: 0.75rem;
+  --font-ui-smaller: 0.6875rem;
+  --font-ui-smallest: 0.625rem;
+
+  --code-size: 0.8125rem;
+  --line-height-normal: 1.5;
+  --line-height-tight: 1.3;
+
+  /* 8px-First Spacing & Concentric Radii */
+  --radius-s: var(--eb-radius-xs);
+  --radius-m: var(--eb-radius-sm);
+  --radius-l: var(--eb-radius-md);
+  --radius-xl: var(--eb-radius-lg);
+
+  --input-radius: var(--eb-radius-sm);
+  --button-radius: var(--eb-radius-sm);
+  --checkbox-radius: var(--eb-radius-xs);
+  --toggle-radius: var(--eb-radius-md);
+  --toggle-thumb-radius: var(--eb-radius-sm);
+  --slider-thumb-radius: var(--eb-radius-sm);
+  --callout-radius: var(--eb-radius-md);
+  --code-radius: var(--eb-radius-md);
+  --tab-radius-active: var(--eb-radius-sm) var(--eb-radius-sm) 0 0;
+
+  --p-spacing: var(--eb-spacing-lg);
+  --heading-spacing: var(--eb-spacing-xxxl);
+  --list-spacing: var(--eb-spacing-xs);
+  --nav-folder-spacing: var(--eb-spacing-sm);
+  --callout-padding: var(--eb-spacing-lg);
+  --callout-margin: var(--eb-spacing-xl) 0;
+  --file-line-width: 44rem;
+  --file-margins: var(--eb-spacing-xxxl);
+
+  --border-width: 1px;
+  --divider-width: 1px;
+  --icon-stroke: 1.5px;
+  --icon-xs-stroke-width: 1.5px;
+  --icon-s-stroke-width: 1.5px;
+  --icon-m-stroke-width: 1.5px;
+
+  /* Links */
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+  --link-external-decoration: none;
+  --link-external-decoration-hover: underline;
+
+  /* Two-Tier Physics-Based Motion */
+  --anim-motion-smooth: var(--eb-ease-spring-smooth);
+  --anim-motion-swing: var(--eb-ease-spring-snappy);
+  --anim-motion-jumpy: var(--eb-ease-spring-bounce);
+  --anim-duration-fast: var(--eb-duration-fade);
+  --anim-duration-moderate: var(--eb-duration-modal);
+}
+
+/* ---------------------------------------------------------------------------
+ * 2. Semantic Surfaces, Foregrounds, Borders, Accents & Extended Colors
+ * --------------------------------------------------------------------------- */
+body.theme-light,
+body.theme-dark {
+  /* Monotonic Surface Elevation */
+  --background-primary: var(--eb-surface-canvas);
+  --background-primary-alt: var(--eb-surface-subtle);
+  --background-secondary: var(--eb-surface-inset);
+  --background-secondary-alt: var(--eb-surface-subtle);
+
+  /* Borderless chrome; translucent hairlines reserved for structural content cues */
+  --eb-obsidian-hairline: color-mix(in srgb, var(--eb-fg) 8%, transparent);
+  --eb-obsidian-hairline-strong: color-mix(in srgb, var(--eb-fg) 14%, transparent);
+  --eb-obsidian-guide: color-mix(in srgb, var(--eb-fg) 6%, transparent);
+  --eb-obsidian-guide-active: color-mix(in srgb, var(--eb-fg) 16%, transparent);
+
+  --background-modifier-hover: color-mix(in srgb, var(--eb-surface-indicator) 65%, transparent);
+  --background-modifier-active-hover: var(--eb-surface-indicator);
+  --background-modifier-border: transparent;
+  --background-modifier-border-hover: transparent;
+  --background-modifier-border-focus: var(--eb-focus-ring);
+  --background-modifier-form-field: var(--eb-surface-subtle);
+  --background-modifier-cover: var(--eb-scrim);
+  --background-modifier-error: var(--eb-danger);
+  --background-modifier-error-hover: var(--eb-danger);
+  --background-modifier-success: var(--eb-success);
+  --background-modifier-message: var(--eb-surface-emphasis);
+
+  --divider-color: transparent;
+  --divider-color-hover: var(--eb-obsidian-hairline-strong);
+  --code-background: var(--eb-surface-subtle);
+
+  --ribbon-background: var(--eb-surface-inset);
+  --ribbon-background-collapsed: var(--eb-surface-inset);
+  --titlebar-background: var(--eb-surface-inset);
+  --titlebar-background-focused: var(--eb-surface-inset);
+  --tab-container-background: var(--eb-surface-inset);
+  --tab-background-active: var(--eb-surface-canvas);
+  --tab-text-color: var(--eb-fg-subtle);
+  --tab-text-color-focused: var(--eb-fg-muted);
+  --tab-text-color-focused-active: var(--eb-fg);
+  --tab-outline-color: transparent;
+  --tab-divider-color: transparent;
+  --nav-item-background-active: var(--eb-surface-elevated);
+  --nav-item-color-active: var(--eb-fg);
+  --nav-item-weight-active: 500;
+  --status-bar-background: var(--eb-surface-inset);
+  --status-bar-border-color: transparent;
+  --nav-indentation-guide-color: var(--eb-obsidian-guide);
+  --indentation-guide-color: var(--eb-obsidian-guide);
+  --indentation-guide-color-active: var(--eb-obsidian-guide-active);
+  --hr-color: var(--eb-obsidian-hairline);
+  --table-border-color: var(--eb-obsidian-hairline);
+  --blockquote-border-color: var(--eb-obsidian-hairline-strong);
+
+  /* Foregrounds & Status */
+  --text-normal: var(--eb-fg);
+  --text-muted: var(--eb-fg-muted);
+  --text-faint: var(--eb-fg-subtle);
+  --text-on-accent: var(--eb-fg-on-accent);
+  --text-on-accent-inverted: var(--eb-fg);
+  --text-error: var(--eb-danger);
+  --text-warning: var(--eb-warning);
+  --text-success: var(--eb-success);
+
+  /* Accent & Interactive States (overrides inline appearance.json accent) */
+  --color-accent: var(--eb-accent);
+  --color-accent-1: var(--eb-accent-solid);
+  --color-accent-2: color-mix(in srgb, var(--eb-accent-solid) 86%, var(--eb-fg-on-accent));
+  --interactive-normal: var(--eb-surface-subtle);
+  --interactive-hover: color-mix(in srgb, var(--eb-surface-indicator) 65%, transparent);
+  --interactive-accent: var(--eb-accent-solid);
+  --interactive-accent-hover: color-mix(in srgb, var(--eb-accent-solid) 88%, var(--eb-fg-on-accent));
+  --text-accent: var(--eb-accent);
+  --text-accent-hover: color-mix(in srgb, var(--eb-accent) 82%, var(--eb-fg));
+  --text-selection: var(--eb-highlight-bg);
+  --text-highlight-bg: var(--eb-highlight-bg);
+  --caret-color: var(--eb-accent);
+  --checkbox-color: var(--eb-accent-solid);
+  --checkbox-color-hover: var(--interactive-accent-hover);
+  --checkbox-border-color: var(--eb-border-default);
+  --checkbox-border-color-hover: var(--eb-fg-muted);
+  --checkbox-marker-color: var(--eb-fg-on-accent);
+  --checklist-done-color: var(--eb-fg-subtle);
+  --checklist-done-decoration: line-through;
+  --tab-text-color-focused-active-current: var(--eb-accent);
+
+  /* Shadows */
+  --shadow-s: var(--eb-shadow-sm);
+  --shadow-l: var(--eb-shadow-lg);
+
+  /* Extended Obsidian Colors Mapped to 8ball Semantic Tokens */
+  --color-red: var(--eb-danger);
+  --color-red-rgb: var(--eb-danger-rgb);
+  --color-orange: var(--eb-warning);
+  --color-orange-rgb: var(--eb-warning-rgb);
+  --color-yellow: var(--eb-accent);
+  --color-yellow-rgb: var(--eb-accent-rgb);
+  --color-green: var(--eb-success);
+  --color-green-rgb: var(--eb-success-rgb);
+  --color-cyan: var(--eb-tip);
+  --color-cyan-rgb: var(--eb-tip-rgb);
+  --color-blue: var(--eb-info);
+  --color-blue-rgb: var(--eb-info-rgb);
+  --color-purple: var(--eb-example);
+  --color-purple-rgb: var(--eb-example-rgb);
+  --color-pink: color-mix(in srgb, var(--eb-danger) 65%, var(--eb-example));
+  --color-pink-rgb: var(--eb-danger-rgb);
+
+  /* Semantic Callout RGB Anchors */
+  --callout-default: var(--eb-info-rgb);
+  --callout-info: var(--eb-info-rgb);
+  --callout-todo: var(--eb-info-rgb);
+  --callout-summary: var(--eb-tip-rgb);
+  --callout-tip: var(--eb-tip-rgb);
+  --callout-important: var(--eb-tip-rgb);
+  --callout-success: var(--eb-success-rgb);
+  --callout-question: var(--eb-warning-rgb);
+  --callout-warning: var(--eb-warning-rgb);
+  --callout-fail: var(--eb-danger-rgb);
+  --callout-error: var(--eb-danger-rgb);
+  --callout-bug: var(--eb-danger-rgb);
+  --callout-example: var(--eb-example-rgb);
+  --callout-quote: var(--eb-fg-muted-rgb);
+}
+
+/* Base Neutral Scale Alignment (--color-base-00 .. --color-base-100) */
+.theme-light {
+  --color-base-00: var(--eb-white);
+  --color-base-05: var(--eb-alabaster-50);
+  --color-base-10: var(--eb-alabaster-100);
+  --color-base-20: var(--eb-alabaster-200);
+  --color-base-25: var(--eb-alabaster-300);
+  --color-base-30: var(--eb-alabaster-400);
+  --color-base-35: var(--eb-alabaster-500);
+  --color-base-40: var(--eb-alabaster-600);
+  --color-base-50: var(--eb-alabaster-700);
+  --color-base-60: var(--eb-alabaster-800);
+  --color-base-70: var(--eb-alabaster-850);
+  --color-base-100: var(--eb-alabaster-950);
+}
+
+.theme-dark {
+  --color-base-00: var(--eb-black);
+  --color-base-05: var(--eb-alabaster-950);
+  --color-base-10: var(--eb-alabaster-900);
+  --color-base-20: var(--eb-alabaster-850);
+  --color-base-25: var(--eb-alabaster-800);
+  --color-base-30: var(--eb-alabaster-700);
+  --color-base-35: var(--eb-alabaster-600);
+  --color-base-40: var(--eb-alabaster-500);
+  --color-base-50: var(--eb-alabaster-400);
+  --color-base-60: var(--eb-alabaster-300);
+  --color-base-70: var(--eb-alabaster-200);
+  --color-base-100: var(--eb-alabaster-100);
+}
+
+/* ---------------------------------------------------------------------------
+ * 3. Typography & Editorial Prose Micro-Craft
+ * --------------------------------------------------------------------------- */
+.inline-title {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.markdown-rendered h1,
+.cm-header-1 {
+  letter-spacing: -0.02em;
+}
+
+.markdown-rendered h2,
+.cm-header-2 {
+  letter-spacing: -0.015em;
+}
+
+.markdown-rendered h3,
+.cm-header-3 {
+  letter-spacing: -0.01em;
+}
+
+.markdown-rendered h4,
+.cm-header-4 {
+  letter-spacing: -0.005em;
+}
+
+.markdown-rendered h6,
+.cm-header-6 {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6, th) {
+  text-wrap: balance;
+}
+
+.markdown-rendered :is(p, blockquote, li) {
+  text-wrap: pretty;
+}
+
+.markdown-rendered blockquote {
+  hanging-punctuation: first;
+  border-inline-start-color: var(--eb-obsidian-hairline-strong);
+  color: var(--eb-fg-muted);
+}
+
+.markdown-rendered :is(a, .internal-link, .external-link),
+.markdown-source-view.mod-cm6 :is(.cm-hmd-internal-link, .cm-link, .cm-url) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* Opaque high-contrast selection matching 8ball Web ::selection */
+.markdown-rendered ::selection,
+.markdown-source-view.mod-cm6 ::selection {
+  background-color: var(--eb-accent-solid);
+  color: var(--eb-fg-on-accent);
+}
+
+/* Tabular numerals for structured data, Daily Notes dates, counters & step numbers */
+.markdown-rendered table,
+.metadata-container,
+.bases-view,
+.status-bar,
+.task-list-item,
+.nav-file-tag,
+.nav-file-title-content,
+.tree-item-flair,
+.cm-lineNumbers,
+.markdown-rendered ol > li::marker {
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-file-tag {
+  letter-spacing: 0.05em;
+}
+
+.markdown-rendered ol > li::marker {
+  color: var(--eb-fg-muted);
+}
+
+/* Proximity chunking for nested step lists */
+.markdown-rendered :is(ol, ul) > li:has(> ul, > ol) + li,
+.markdown-rendered :is(ol, ul) > li + li:has(> ul, > ol) {
+  margin-top: var(--eb-spacing-md);
+}
+
+/* Embedded image 1px inset edge definition */
+.markdown-rendered img,
+.markdown-source-view.mod-cm6 img {
+  border-radius: var(--eb-radius-sm);
+  outline: 1px solid var(--eb-image-outline);
+  outline-offset: -1px;
+}
+
+/* Inline code & fenced code blocks (Live Preview + Reading View parity) */
+.markdown-rendered :not(pre) > code {
+  background-color: var(--eb-surface-subtle);
+  border: none;
+  border-radius: var(--eb-radius-xs);
+  padding: 0.125rem 0.35rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.markdown-rendered pre {
+  background-color: var(--eb-surface-subtle);
+  border: none;
+  border-radius: var(--eb-radius-md);
+  margin-top: var(--eb-spacing-md);
+  margin-bottom: var(--eb-spacing-md);
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.cm-s-obsidian span.cm-inline-code {
+  border-radius: var(--eb-radius-xs);
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.cm-s-obsidian .HyperMD-codeblock {
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.markdown-source-view.mod-cm6 .cm-preview-code-block {
+  margin-top: var(--eb-spacing-md);
+  margin-bottom: var(--eb-spacing-md);
+}
+
+li > pre,
+li .cm-preview-code-block {
+  margin-top: var(--eb-spacing-sm);
+  margin-bottom: var(--eb-spacing-md);
+}
+
+/* ---------------------------------------------------------------------------
+ * 4. Semantic Callouts (All 13 Obsidian Types)
+ * --------------------------------------------------------------------------- */
+.callout {
+  margin-top: var(--eb-spacing-xl);
+  margin-bottom: var(--eb-spacing-xl);
+  border-radius: var(--eb-radius-md);
+  border: none;
+  --callout-color: var(--callout-default);
+}
+
+.markdown-source-view.mod-cm6 .cm-embed-block:has(.callout),
+.markdown-source-view.mod-cm6 .callout {
+  margin-top: var(--eb-spacing-xl);
+  margin-bottom: var(--eb-spacing-xl);
+}
+
+li > .callout,
+li > .cm-embed-block:has(.callout) {
+  margin-top: var(--eb-spacing-sm);
+  margin-bottom: var(--eb-spacing-sm);
+}
+
+.callout-content :last-child {
+  margin-bottom: 0;
+}
+
+.callout pre,
+.callout img {
+  border-radius: var(--eb-radius-xs);
+}
+
+.callout[data-callout="tip"],
+.callout[data-callout="hint"],
+.callout[data-callout="important"] {
+  --callout-icon: lucide-lightbulb;
+}
+
+/* Info / Note / Todo (Blue) */
+.callout:is([data-callout="note"], [data-callout="info"], [data-callout="todo"]) {
+  --eb-callout-fg: var(--eb-info);
+  background-color: var(--eb-info-surface);
+}
+
+/* Tip / Hint / Important / Summary / Abstract / TLDR (Cyan) */
+.callout:is(
+    [data-callout="tip"],
+    [data-callout="hint"],
+    [data-callout="important"],
+    [data-callout="summary"],
+    [data-callout="abstract"],
+    [data-callout="tldr"]
+  ) {
+  --eb-callout-fg: var(--eb-tip);
+  background-color: var(--eb-tip-surface);
+}
+
+/* Success / Check / Done (Green) */
+.callout:is([data-callout="success"], [data-callout="check"], [data-callout="done"]) {
+  --eb-callout-fg: var(--eb-success);
+  background-color: var(--eb-success-surface);
+}
+
+/* Warning / Caution / Attention / Question / Help / FAQ (Orange) */
+.callout:is(
+    [data-callout="warning"],
+    [data-callout="caution"],
+    [data-callout="attention"],
+    [data-callout="question"],
+    [data-callout="help"],
+    [data-callout="faq"]
+  ) {
+  --eb-callout-fg: var(--eb-warning);
+  background-color: var(--eb-warning-surface);
+}
+
+/* Failure / Fail / Missing / Danger / Error / Bug (Red) */
+.callout:is(
+    [data-callout="failure"],
+    [data-callout="fail"],
+    [data-callout="missing"],
+    [data-callout="danger"],
+    [data-callout="error"],
+    [data-callout="bug"]
+  ) {
+  --eb-callout-fg: var(--eb-danger);
+  background-color: var(--eb-danger-surface);
+}
+
+/* Example (Purple) */
+.callout[data-callout="example"] {
+  --eb-callout-fg: var(--eb-example);
+  background-color: var(--eb-example-surface);
+}
+
+/* Quote / Cite (Alabaster Subtle) */
+.callout:is([data-callout="quote"], [data-callout="cite"]) {
+  --eb-callout-fg: var(--eb-fg-muted);
+  background-color: var(--eb-surface-subtle);
+}
+
+.callout-title {
+  color: var(--eb-callout-fg, var(--eb-info));
+}
+
+.callout-icon .svg-icon {
+  color: var(--eb-callout-fg, var(--eb-info));
+}
+
+/* ---------------------------------------------------------------------------
+ * 5. Borderless Frosted Glass Overlays & Concentric Geometry
+ * --------------------------------------------------------------------------- */
+.menu {
+  background-color: var(--eb-material-elevated);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: none;
+  border-radius: var(--eb-radius-md);
+  padding: var(--eb-spacing-xs);
+  box-shadow: var(--eb-shadow-glass);
+  animation: none;
+}
+
+.menu-item {
+  border-radius: var(--eb-radius-sm);
+  padding: var(--eb-spacing-xs) var(--eb-spacing-sm);
+}
+
+.menu-separator {
+  border-color: var(--eb-obsidian-hairline);
+  margin: var(--eb-spacing-xs) calc(var(--eb-spacing-xs) * -1);
+}
+
+.prompt {
+  background-color: var(--eb-material-elevated);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: none;
+  border-radius: var(--eb-radius-lg);
+  box-shadow: var(--eb-shadow-glass);
+  animation: none;
+}
+
+.prompt-input-container {
+  padding: var(--eb-spacing-sm) var(--eb-spacing-sm) 0;
+}
+
+.prompt input.prompt-input {
+  background-color: var(--eb-surface-subtle);
+  border: 1px solid transparent;
+  border-radius: var(--eb-radius-sm);
+  padding: var(--eb-spacing-sm) var(--eb-spacing-md);
+}
+
+.prompt-input-container .search-input-clear-button {
+  inset-inline-end: var(--eb-spacing-lg);
+}
+
+.prompt-results {
+  padding: var(--eb-spacing-sm);
+}
+
+.suggestion-container {
+  background-color: var(--eb-material-elevated);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: none;
+  border-radius: var(--eb-radius-md);
+  padding: var(--eb-spacing-xs);
+  box-shadow: var(--eb-shadow-glass);
+}
+
+.suggestion-item {
+  border-radius: var(--eb-radius-sm);
+}
+
+.modal {
+  background-color: var(--eb-material-elevated);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: none;
+  border-radius: var(--eb-radius-lg);
+  box-shadow: var(--eb-shadow-glass);
+}
+
+.modal-bg {
+  background-color: var(--eb-scrim);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.popover.hover-popover {
+  background-color: var(--eb-material-elevated);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: none;
+  border-radius: var(--eb-radius-md);
+  box-shadow: var(--eb-shadow-glass);
+}
+
+@keyframes eb-popover-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .popover.hover-popover {
+    animation: eb-popover-enter var(--eb-duration-spring-snappy) var(--eb-ease-spring-snappy) both;
+  }
+}
+
+.status-bar {
+  bottom: var(--eb-spacing-sm);
+  inset-inline-end: var(--eb-spacing-sm);
+  background-color: var(--eb-material-base);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border: none;
+  border-radius: var(--eb-radius-sm);
+  padding: var(--eb-spacing-xs) var(--eb-spacing-sm);
+  box-shadow: var(--eb-shadow-glass);
+}
+
+.status-bar-item.mod-clickable {
+  border-radius: var(--eb-radius-xs);
+  padding: var(--eb-spacing-xxs) var(--eb-spacing-xs);
+}
+
+.tooltip {
+  background-color: var(--eb-surface-emphasis);
+  color: var(--eb-fg-on-emphasis);
+  border-radius: var(--eb-radius-sm);
+  box-shadow: var(--eb-shadow-md);
+}
+
+/* ---------------------------------------------------------------------------
+ * 6. Interactive Controls, Focus Rings, Chrome, Plugins & Mobile Ergonomics
+ * --------------------------------------------------------------------------- */
+/* Zero-shift 2px focus indicators on form fields */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+.search-input-container input:focus-visible {
+  outline: none;
+  border-color: var(--eb-focus-ring);
+  box-shadow: inset 0 0 0 1px var(--eb-focus-ring);
+}
+
+:where(button, [role="button"], a, summary, .clickable-icon, input[type="checkbox"], input[type="radio"]):focus-visible {
+  outline: 2px solid var(--eb-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Tactile tap-highlight restraint */
+button,
+.clickable-icon,
+.menu-item,
+.nav-file-title,
+.nav-folder-title,
+.workspace-tab-header {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Borderless tonal pills for tabs & sidebar navigation */
+.workspace-tab-header.is-active::before,
+.workspace-tab-header.is-active::after {
+  display: none;
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  font-weight: 500;
+}
+
+.nav-file-title,
+.nav-folder-title,
+.tree-item-self {
+  border-radius: var(--eb-radius-sm);
+}
+
+/* Instant (< 16ms) dense-row hover tracking without fade-in lag */
+.nav-file-title,
+.nav-folder-title,
+.tree-item-self,
+.menu-item,
+.suggestion-item {
+  transition-duration: 0ms;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  button:not(:disabled),
+  .clickable-icon {
+    transition: scale var(--eb-duration-spring-snappy) var(--eb-ease-spring-snappy);
+  }
+
+  button:not(:disabled):active,
+  .clickable-icon:active {
+    scale: 0.96;
+  }
+}
+
+/* Desktop compact hit-target expansion (>= 24x24px WCAG 2.2 AA floor) */
+.workspace-tab-header-inner-close-button,
+.nav-action-button,
+.view-action {
+  position: relative;
+}
+
+.workspace-tab-header-inner-close-button::after,
+.nav-action-button::after,
+.view-action::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+}
+
+/* 8px-aligned top-level folder rhythm in Files panel */
+.nav-files-container .nav-folder.mod-root > .nav-folder-children > .nav-folder,
+.nav-files-container .tree-item.mod-root > .tree-item-children > .tree-item.nav-folder {
+  margin-top: var(--nav-folder-spacing, var(--eb-spacing-sm));
+}
+
+.nav-files-container .nav-folder.mod-root > .nav-folder-children > .nav-folder:first-child,
+.nav-files-container .tree-item.mod-root > .tree-item-children > .tree-item.nav-folder:first-child {
+  margin-top: 0;
+}
+
+/* Canvas & Graph semantic alignment */
+.canvas-node-container {
+  border-radius: var(--eb-radius-md);
+  border: none;
+}
+
+.graph-view.color-fill {
+  color: var(--eb-fg-subtle);
+}
+
+.graph-view.color-fill-highlight {
+  color: var(--eb-accent);
+}
+
+.graph-view.color-line {
+  color: var(--eb-obsidian-hairline-strong);
+}
+
+.graph-view.color-line-highlight {
+  color: var(--eb-accent);
+}
+
+.graph-view.color-text {
+  color: var(--eb-fg);
+}
+
+/* Mobile 44x44 Fitts's Law hit targets */
+:is(.is-mobile, .is-phone) :is(.clickable-icon, .view-action, .menu-item) {
+  min-height: 2.75rem;
+}
+
+:is(.is-mobile, .is-phone) :is(.clickable-icon, .view-action) {
+  min-width: 2.75rem;
+}
+
+/* ---------------------------------------------------------------------------
+ * 7. Edge-Aware Scroll Fades (Sidebar Panes & Main Markdown Canvas)
+ * --------------------------------------------------------------------------- */
+@property --eb-scroll-fade-start {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --eb-scroll-fade-end {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes eb-scroll-fade-start {
+  from {
+    --eb-scroll-fade-start: 0px;
+  }
+  to {
+    --eb-scroll-fade-start: var(--eb-scroll-fade-size, 2.5rem);
+  }
+}
+
+@keyframes eb-scroll-fade-end {
+  from {
+    --eb-scroll-fade-end: var(--eb-scroll-fade-size, 2.5rem);
+  }
+  to {
+    --eb-scroll-fade-end: 0px;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .workspace-leaf-content[data-type="markdown"] > .view-content {
+    background-color: var(--background-primary);
+  }
+
+  /* Compact fade for sidebar tree & list scrollers */
+  :is(
+    .nav-files-container,
+    .workspace-leaf-content[data-type="search"] .search-result-container,
+    .workspace-leaf-content[data-type="bookmarks"] > .view-content,
+    .outline,
+    .backlink-pane,
+    .outgoing-link-pane,
+    .tag-container
+  ) {
+    --eb-scroll-fade-size: 1.75rem;
+    --eb-scroll-fade-range: 2.5rem;
+  }
+
+  /* Canonical fade for main Markdown Live Preview / Source & Reading scrollers */
+  :is(
+    .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-source-view.mod-cm6 > .cm-editor > .cm-scroller,
+    .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-reading-view > .markdown-preview-view
+  ) {
+    --eb-scroll-fade-size: 2.5rem;
+    --eb-scroll-fade-range: 3rem;
+  }
+
+  :is(
+    .nav-files-container,
+    .workspace-leaf-content[data-type="search"] .search-result-container,
+    .workspace-leaf-content[data-type="bookmarks"] > .view-content,
+    .outline,
+    .backlink-pane,
+    .outgoing-link-pane,
+    .tag-container,
+    .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-source-view.mod-cm6 > .cm-editor > .cm-scroller,
+    .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-reading-view > .markdown-preview-view
+  ) {
+    scroll-padding-block: var(--eb-scroll-fade-size, 2.5rem);
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent,
+      var(--eb-black) var(--eb-scroll-fade-start),
+      var(--eb-black) calc(100% - var(--eb-scroll-fade-end)),
+      transparent
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent,
+      var(--eb-black) var(--eb-scroll-fade-start),
+      var(--eb-black) calc(100% - var(--eb-scroll-fade-end)),
+      transparent
+    );
+    animation:
+      eb-scroll-fade-start 1ms linear both,
+      eb-scroll-fade-end 1ms linear both;
+    animation-range:
+      0 var(--eb-scroll-fade-range, 3rem),
+      calc(100% - var(--eb-scroll-fade-range, 3rem)) 100%;
+    /* Declared after the animation shorthand, which resets animation-timeline */
+    animation-timeline: scroll(self y);
+  }
+
+  /* Horizontal edge-aware fade for overflowing workspace tab strips */
+  .workspace-tab-header-container-inner {
+    --eb-scroll-fade-size: 1.5rem;
+    --eb-scroll-fade-range: 2rem;
+    scroll-padding-inline: var(--eb-scroll-fade-size);
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      var(--eb-black) var(--eb-scroll-fade-start),
+      var(--eb-black) calc(100% - var(--eb-scroll-fade-end)),
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      var(--eb-black) var(--eb-scroll-fade-start),
+      var(--eb-black) calc(100% - var(--eb-scroll-fade-end)),
+      transparent
+    );
+    animation:
+      eb-scroll-fade-start 1ms linear both,
+      eb-scroll-fade-end 1ms linear both;
+    animation-range:
+      0 var(--eb-scroll-fade-range),
+      calc(100% - var(--eb-scroll-fade-range)) 100%;
+    /* Declared after the animation shorthand, which resets animation-timeline */
+    animation-timeline: scroll(self x);
+  }
+}
+
+/* Forced Colors / High Contrast Accessibility */
+@media (forced-colors: active) {
+  .menu,
+  .prompt,
+  .modal,
+  .popover.hover-popover,
+  .suggestion-container,
+  .status-bar,
+  .callout,
+  .markdown-rendered :not(pre) > code,
+  .markdown-rendered pre,
+  .canvas-node-container {
+    border: 1px solid CanvasText;
+  }
+
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
+
+/* Motion restraint under prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
