@@ -365,7 +365,7 @@
   --eb-accent-surface-rgb: 247, 255, 224;
   --eb-highlight-fg: var(--eb-lime-700);
   --eb-highlight-fg-rgb: 77, 97, 4;
-  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-400) 24%, transparent);
+  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 55%, transparent);
   --eb-focus-ring: var(--eb-lime-700);
   --eb-focus-ring-rgb: 77, 97, 4;
   --eb-danger: var(--eb-red-800);
@@ -467,7 +467,7 @@ body.theme-light {
   --eb-accent-surface: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
   --eb-highlight-fg: var(--eb-lime-300);
   --eb-highlight-fg-rgb: 220, 255, 80;
-  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
+  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 22%, transparent);
   --eb-focus-ring: var(--eb-lime-300);
   --eb-focus-ring-rgb: 220, 255, 80;
   --eb-danger: var(--eb-red-300);
@@ -607,6 +607,24 @@ body {
   --icon-s-stroke-width: 1.5px;
   --icon-m-stroke-width: 1.5px;
 
+  /* Bases Scannable Density (8px-grid aligned; virtualized via CSS vars) */
+  --bases-header-height: 44px;
+  --bases-header-border-width: 0;
+  --bases-table-row-height: 38px;
+  --bases-table-group-gap: var(--eb-spacing-xxl);
+  --bases-table-column-border-width: 0px;
+  --bases-table-container-border-width: 0px;
+  --bases-table-font-size: var(--font-ui-medium);
+  --bases-table-header-weight: 500;
+  --bases-group-heading-property-size: var(--font-ui-smallest);
+  --bases-group-heading-property-weight: 500;
+  --bases-group-heading-value-size: var(--font-ui-large);
+  --bases-group-heading-value-weight: 600;
+  --bases-cards-border-width: 0px;
+  --bases-cards-radius: var(--eb-radius-md);
+  --bases-kanban-column-radius: var(--eb-radius-md);
+  --bases-kanban-card-radius: var(--eb-radius-sm);
+
   /* Links */
   --link-decoration: none;
   --link-decoration-hover: underline;
@@ -676,6 +694,22 @@ body.theme-dark {
   --hr-color: var(--eb-obsidian-hairline);
   --table-border-color: var(--eb-obsidian-hairline);
   --blockquote-border-color: var(--eb-obsidian-hairline-strong);
+
+  /* Bases Unified Canvas, Subheaders & Borderless Cards */
+  --bases-table-group-background: var(--eb-surface-canvas);
+  --bases-table-header-background: var(--eb-surface-canvas);
+  --bases-table-header-color: var(--eb-fg-subtle);
+  --bases-table-border-color: color-mix(in srgb, var(--eb-fg) 6%, transparent);
+  --bases-table-row-background-hover: color-mix(in srgb, var(--eb-surface-indicator) 35%, transparent);
+  --bases-group-heading-property-color: var(--eb-fg-subtle);
+  --bases-group-heading-value-color: var(--eb-fg);
+  --bases-cards-background: var(--eb-surface-subtle);
+  --bases-cards-shadow: none;
+  --bases-cards-shadow-hover: 0 0 0 1px var(--eb-obsidian-hairline-strong);
+  --bases-kanban-column-background: var(--eb-surface-subtle);
+  --bases-kanban-card-background: var(--eb-surface-elevated);
+  --bases-kanban-card-shadow: var(--eb-shadow-sm);
+  --bases-kanban-card-shadow-hover: var(--eb-shadow-md);
 
   /* Foregrounds & Status */
   --text-normal: var(--eb-fg);
@@ -838,6 +872,21 @@ body.theme-dark {
 .markdown-source-view.mod-cm6 ::selection {
   background-color: var(--eb-accent-solid);
   color: var(--eb-fg-on-accent);
+}
+
+/* Markdown ==highlight== micro-craft (crisp fg lift + multi-line rounded fragments) */
+.markdown-rendered mark {
+  background-color: var(--eb-highlight-bg);
+  color: var(--eb-fg);
+  border-radius: var(--eb-radius-xs);
+  padding: 0.05em 0.18em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.cm-s-obsidian span.cm-highlight {
+  color: var(--eb-fg);
+  border-radius: var(--eb-radius-xs);
 }
 
 /* Tabular numerals for structured data, Daily Notes dates, counters & step numbers */
@@ -1271,6 +1320,61 @@ button,
 
 .graph-view.color-text {
   color: var(--eb-fg);
+}
+
+/* Bases Views: Quiet Row Hairlines, Subheader Proximity & Calm Row Hierarchy */
+.bases-table-container {
+  --table-border-color: color-mix(in srgb, var(--eb-fg) 4%, transparent);
+}
+
+.bases-table-container .bases-tbody {
+  --link-color: var(--eb-fg);
+  --link-color-hover: var(--eb-accent);
+  --link-external-color: var(--eb-fg);
+  --link-external-color-hover: var(--eb-accent);
+  box-shadow: none;
+}
+
+.bases-table-container .bases-tbody .bases-tr {
+  transition-duration: 0ms;
+}
+
+.bases-table-container .bases-tbody .bases-td {
+  color: var(--eb-fg-muted);
+}
+
+.bases-table-container .bases-tbody .multi-select-pill {
+  background-color: var(--eb-surface-subtle);
+  color: var(--eb-fg-muted);
+  border: none;
+  border-radius: var(--eb-radius-xs);
+}
+
+.bases-table .bases-group-heading {
+  align-items: baseline;
+  line-height: 1.35;
+  padding: var(--eb-spacing-md) var(--eb-spacing-sm) var(--eb-spacing-xs);
+  gap: var(--eb-spacing-sm);
+}
+
+.bases-group-heading .bases-group-property {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.bases-group-heading .bases-group-value {
+  letter-spacing: -0.015em;
+}
+
+/* Path-slug hierarchy for Bases folder-grouped headings */
+.bases-group-heading .eb-path-parent {
+  color: var(--eb-fg-subtle);
+  font-weight: 400;
+}
+
+.bases-group-heading .eb-path-leaf {
+  color: var(--eb-fg);
+  font-weight: 600;
 }
 
 /* Mobile 44x44 Fitts's Law hit targets */
