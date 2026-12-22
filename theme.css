@@ -482,8 +482,8 @@ body.theme-light {
   --eb-success-surface-rgb: 9, 42, 13;
   --eb-warning: var(--eb-orange-200);
   --eb-warning-rgb: 242, 180, 130;
-  --eb-warning-surface: var(--eb-orange-950);
-  --eb-warning-surface-rgb: 20, 9, 0;
+  --eb-warning-surface: var(--eb-orange-850);
+  --eb-warning-surface-rgb: 59, 27, 0;
   --eb-info: var(--eb-blue-300);
   --eb-info-rgb: 147, 197, 253;
   --eb-info-surface: var(--eb-blue-950);
@@ -586,7 +586,7 @@ body {
   --checkbox-radius: var(--eb-radius-xs);
   --toggle-radius: var(--eb-radius-md);
   --toggle-thumb-radius: var(--eb-radius-sm);
-  --slider-thumb-radius: var(--eb-radius-sm);
+  --slider-thumb-radius: var(--eb-radius-full);
   --callout-radius: var(--eb-radius-md);
   --code-radius: var(--eb-radius-md);
   --tab-radius-active: var(--eb-radius-sm) var(--eb-radius-sm) 0 0;
@@ -647,7 +647,7 @@ body.theme-dark {
   /* Monotonic Surface Elevation */
   --background-primary: var(--eb-surface-canvas);
   --background-primary-alt: var(--eb-surface-subtle);
-  --background-secondary: var(--eb-surface-inset);
+  --background-secondary: var(--eb-surface-canvas);
   --background-secondary-alt: var(--eb-surface-subtle);
 
   /* Borderless chrome; translucent hairlines reserved for structural content cues */
@@ -672,12 +672,14 @@ body.theme-dark {
   --divider-color-hover: var(--eb-obsidian-hairline-strong);
   --code-background: var(--eb-surface-subtle);
 
-  --ribbon-background: var(--eb-surface-inset);
-  --ribbon-background-collapsed: var(--eb-surface-inset);
-  --titlebar-background: var(--eb-surface-inset);
-  --titlebar-background-focused: var(--eb-surface-inset);
-  --tab-container-background: var(--eb-surface-inset);
+  --ribbon-background: var(--eb-surface-canvas);
+  --ribbon-background-collapsed: var(--eb-surface-canvas);
+  --titlebar-background: var(--eb-surface-canvas);
+  --titlebar-background-focused: var(--eb-surface-canvas);
+  --tab-container-background: var(--eb-surface-canvas);
+  --sidebar-tab-container-background: var(--eb-surface-canvas);
   --tab-background-active: var(--eb-surface-canvas);
+  --tab-inner-background-active: var(--eb-surface-subtle);
   --tab-text-color: var(--eb-fg-subtle);
   --tab-text-color-focused: var(--eb-fg-muted);
   --tab-text-color-focused-active: var(--eb-fg);
@@ -686,7 +688,7 @@ body.theme-dark {
   --nav-item-background-active: var(--eb-surface-elevated);
   --nav-item-color-active: var(--eb-fg);
   --nav-item-weight-active: 500;
-  --status-bar-background: var(--eb-surface-inset);
+  --status-bar-background: var(--eb-surface-canvas);
   --status-bar-border-color: transparent;
   --nav-indentation-guide-color: var(--eb-obsidian-guide);
   --indentation-guide-color: var(--eb-obsidian-guide);
@@ -741,6 +743,12 @@ body.theme-dark {
   --checkbox-marker-color: var(--eb-fg-on-accent);
   --checklist-done-color: var(--eb-fg-subtle);
   --checklist-done-decoration: line-through;
+  --toggle-thumb-color: var(--eb-white);
+  --slider-track-background: var(--eb-obsidian-switch-track);
+  --slider-fill-background: var(--eb-obsidian-switch-track-on);
+  --slider-thumb-background: var(--eb-white);
+  --slider-thumb-background-hover: var(--eb-white);
+  --slider-thumb-shadow: var(--eb-shadow-sm);
   --tab-text-color-focused-active-current: var(--eb-accent);
 
   /* Shadows */
@@ -780,6 +788,28 @@ body.theme-dark {
   --callout-bug: var(--eb-danger-rgb);
   --callout-example: var(--eb-example-rgb);
   --callout-quote: var(--eb-fg-muted-rgb);
+}
+
+body.theme-light {
+  --slider-thumb-border-width: 1px;
+  --slider-thumb-border-color: var(--eb-fg-subtle);
+  --eb-obsidian-switch-track: var(--eb-fg-subtle);
+  --eb-obsidian-switch-track-hover: var(--eb-fg-muted);
+  --eb-obsidian-switch-track-ring: transparent;
+  --eb-obsidian-switch-track-ring-hover: transparent;
+  --eb-obsidian-switch-track-on: var(--interactive-accent);
+  --eb-obsidian-switch-track-on-hover: var(--interactive-accent-hover);
+}
+
+body.theme-dark {
+  --slider-thumb-border-width: 0px;
+  --slider-thumb-border-color: transparent;
+  --eb-obsidian-switch-track: var(--eb-surface-indicator);
+  --eb-obsidian-switch-track-hover: var(--eb-surface-indicator);
+  --eb-obsidian-switch-track-ring: var(--eb-fg-subtle);
+  --eb-obsidian-switch-track-ring-hover: var(--eb-fg-muted);
+  --eb-obsidian-switch-track-on: var(--eb-lime-600);
+  --eb-obsidian-switch-track-on-hover: color-mix(in srgb, var(--eb-lime-600) 86%, var(--eb-accent-solid));
 }
 
 /* Base Neutral Scale Alignment (--color-base-00 .. --color-base-100) */
@@ -1221,6 +1251,74 @@ select:focus-visible,
 :where(button, [role="button"], a, summary, .clickable-icon, input[type="checkbox"], input[type="radio"]):focus-visible {
   outline: 2px solid var(--eb-focus-ring);
   outline-offset: 2px;
+}
+
+/* Accessible toggle switches (white thumb, WCAG 1.4.11 >= 3:1 across light & dark surfaces) */
+.checkbox-container {
+  background-color: var(--eb-obsidian-switch-track);
+  box-shadow: inset 0 0 0 1px var(--eb-obsidian-switch-track-ring);
+}
+
+.checkbox-container:not(.is-disabled):not(.is-enabled):hover {
+  background-color: var(--eb-obsidian-switch-track-hover);
+  box-shadow: inset 0 0 0 1px var(--eb-obsidian-switch-track-ring-hover);
+}
+
+.checkbox-container.is-enabled {
+  background-color: var(--eb-obsidian-switch-track-on);
+  box-shadow: none;
+}
+
+.checkbox-container.is-enabled:not(.is-disabled):hover {
+  background-color: var(--eb-obsidian-switch-track-on-hover);
+}
+
+.checkbox-container::after {
+  box-shadow: var(--eb-shadow-sm);
+}
+
+.checkbox-container:focus-visible,
+.modal .checkbox-container:focus-visible {
+  outline: 2px solid var(--eb-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Accessible range sliders (matches toggle switches: pill white thumb, borderless filled half, ringed unfilled half in dark mode) */
+input[type="range"] {
+  box-sizing: border-box;
+  height: 6px;
+  border: 1px solid transparent;
+  border-radius: var(--eb-radius-full);
+  background-color: transparent;
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  background-image:
+    linear-gradient(var(--eb-obsidian-switch-track), var(--eb-obsidian-switch-track)),
+    linear-gradient(var(--eb-obsidian-switch-track-ring), var(--eb-obsidian-switch-track-ring));
+}
+
+input[type="range"].slider {
+  background-clip: border-box, padding-box, border-box;
+  background-image:
+    linear-gradient(
+      to var(--inset-end),
+      var(--slider-fill-background) var(--slider-fill-position),
+      transparent var(--slider-fill-position)
+    ),
+    linear-gradient(var(--eb-obsidian-switch-track), var(--eb-obsidian-switch-track)),
+    linear-gradient(var(--eb-obsidian-switch-track-ring), var(--eb-obsidian-switch-track-ring));
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  top: calc((4px - var(--slider-thumb-height)) / 2);
+}
+
+input[type="range"]:where(:not(:disabled))::-webkit-slider-thumb:active {
+  top: calc((4px - var(--slider-thumb-height-active)) / 2);
 }
 
 /* Tactile tap-highlight restraint */
