@@ -802,10 +802,59 @@ body.theme-light {
 }
 
 body.theme-dark {
+  /* Lower-contrast dark reading palette (Obsidian-only; keeps Web/Apple tokens unchanged) */
+  --eb-surface-inset: var(--eb-alabaster-950);
+  --eb-surface-inset-rgb: 10, 12, 13;
+  --eb-surface-canvas: var(--eb-alabaster-900);
+  --eb-surface-canvas-rgb: 20, 24, 25;
+  --eb-surface-subtle: var(--eb-alabaster-850);
+  --eb-surface-subtle-rgb: 30, 37, 37;
+  --eb-surface-elevated: var(--eb-alabaster-800);
+  --eb-surface-elevated-rgb: 41, 50, 50;
+  --eb-surface-indicator: var(--eb-alabaster-700);
+  --eb-surface-indicator-rgb: 62, 75, 72;
+  --eb-surface-emphasis: var(--eb-alabaster-600);
+  --eb-surface-emphasis-rgb: 83, 100, 93;
+
+  --eb-material-thin: color-mix(in srgb, var(--eb-alabaster-800) 32%, transparent);
+  --eb-material-base: color-mix(in srgb, var(--eb-alabaster-800) 44%, transparent);
+  --eb-material-thick: color-mix(in srgb, var(--eb-alabaster-800) 58%, transparent);
+  --eb-material-elevated: color-mix(in srgb, var(--eb-alabaster-800) 76%, transparent);
+
+  --eb-fg: var(--eb-alabaster-200);
+  --eb-fg-rgb: 189, 199, 186;
+  --eb-fg-muted: var(--eb-alabaster-300);
+  --eb-fg-muted-rgb: 157, 174, 157;
+  --eb-fg-subtle: var(--eb-alabaster-400);
+  --eb-fg-subtle-rgb: 130, 150, 134;
+
+  --eb-border-default: var(--eb-alabaster-600);
+  --eb-border-default-rgb: 83, 100, 93;
+  --eb-border-muted: var(--eb-alabaster-700);
+  --eb-border-muted-rgb: 62, 75, 72;
+  --eb-border-subtle: var(--eb-alabaster-850);
+  --eb-border-subtle-rgb: 30, 37, 37;
+
+  --eb-accent: var(--eb-lime-400);
+  --eb-accent-rgb: 192, 230, 46;
+  --eb-accent-solid: var(--eb-lime-400);
+  --eb-accent-solid-rgb: 192, 230, 46;
+  --eb-accent-surface: color-mix(in srgb, var(--eb-lime-400) 14%, transparent);
+  --eb-highlight-fg: var(--eb-lime-400);
+  --eb-highlight-fg-rgb: 192, 230, 46;
+  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-400) 20%, transparent);
+  --eb-focus-ring: var(--eb-lime-400);
+  --eb-focus-ring-rgb: 192, 230, 46;
+
+  --accent-h: 72 !important;
+  --accent-s: 79% !important;
+  --accent-l: 54% !important;
+  --color-accent-hsl: 72, 79%, 54% !important;
+
   --slider-thumb-border-width: 0px;
   --slider-thumb-border-color: transparent;
-  --eb-obsidian-switch-track: var(--eb-surface-indicator);
-  --eb-obsidian-switch-track-hover: var(--eb-surface-indicator);
+  --eb-obsidian-switch-track: var(--eb-surface-elevated);
+  --eb-obsidian-switch-track-hover: var(--eb-surface-elevated);
   --eb-obsidian-switch-track-ring: var(--eb-fg-subtle);
   --eb-obsidian-switch-track-ring-hover: var(--eb-fg-muted);
   --eb-obsidian-switch-track-on: var(--eb-lime-600);
@@ -829,8 +878,8 @@ body.theme-dark {
 }
 
 .theme-dark {
-  --color-base-00: var(--eb-black);
-  --color-base-05: var(--eb-alabaster-950);
+  --color-base-00: var(--eb-alabaster-950);
+  --color-base-05: var(--eb-alabaster-900);
   --color-base-10: var(--eb-alabaster-900);
   --color-base-20: var(--eb-alabaster-850);
   --color-base-25: var(--eb-alabaster-800);
@@ -839,8 +888,8 @@ body.theme-dark {
   --color-base-40: var(--eb-alabaster-500);
   --color-base-50: var(--eb-alabaster-400);
   --color-base-60: var(--eb-alabaster-300);
-  --color-base-70: var(--eb-alabaster-200);
-  --color-base-100: var(--eb-alabaster-100);
+  --color-base-70: var(--eb-alabaster-300);
+  --color-base-100: var(--eb-alabaster-200);
 }
 
 /* ---------------------------------------------------------------------------
