@@ -1043,6 +1043,60 @@ li .cm-preview-code-block {
   margin-bottom: var(--eb-spacing-md);
 }
 
+/* Full-width main-canvas tables (breaks out of readable line width cleanly via cqi) */
+.workspace-split.mod-root .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-source-view.mod-cm6 > .cm-editor > .cm-scroller,
+.workspace-split.mod-root .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-reading-view > .markdown-preview-view {
+  container-name: eb-note-canvas;
+  container-type: inline-size;
+}
+
+.workspace-split.mod-root
+  .workspace-leaf-content[data-type="markdown"]
+  > .view-content
+  > .markdown-reading-view
+  > .markdown-preview-view
+  > .markdown-preview-sizer
+  > .el-table {
+  width: 100cqi;
+  max-width: 100cqi;
+  margin-inline: calc((100% - 100cqi) / 2);
+}
+
+.workspace-split.mod-root
+  .workspace-leaf-content[data-type="markdown"]
+  > .view-content
+  > .markdown-source-view.mod-cm6
+  > .cm-editor
+  > .cm-scroller
+  > .cm-sizer
+  > .cm-contentContainer
+  > .cm-content
+  > .cm-table-widget:not(.is-loading) {
+  box-sizing: border-box;
+  width: calc(100cqi + var(--table-drag-handle-size) * 2);
+  max-width: calc(100cqi + var(--table-drag-handle-size) * 2);
+  margin-inline: calc((100% - 100cqi) / 2 - var(--table-drag-handle-size)) !important;
+}
+
+.markdown-rendered .el-table {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+}
+
+.markdown-source-view.mod-cm6 .cm-table-widget {
+  overscroll-behavior-x: contain;
+}
+
+.markdown-source-view.mod-cm6 .cm-table-widget .table-wrapper {
+  min-width: 100%;
+}
+
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  width: 100%;
+}
+
 /* ---------------------------------------------------------------------------
  * 4. Semantic Callouts (All 13 Obsidian Types)
  * --------------------------------------------------------------------------- */
@@ -1634,6 +1688,38 @@ button,
   .workspace-tab-header-container-inner {
     --eb-scroll-fade-size: 1.5rem;
     --eb-scroll-fade-range: 2rem;
+    scroll-padding-inline: var(--eb-scroll-fade-size);
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      var(--eb-black) var(--eb-scroll-fade-start),
+      var(--eb-black) calc(100% - var(--eb-scroll-fade-end)),
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      var(--eb-black) var(--eb-scroll-fade-start),
+      var(--eb-black) calc(100% - var(--eb-scroll-fade-end)),
+      transparent
+    );
+    animation:
+      eb-scroll-fade-start 1ms linear both,
+      eb-scroll-fade-end 1ms linear both;
+    animation-range:
+      0 var(--eb-scroll-fade-range),
+      calc(100% - var(--eb-scroll-fade-range)) 100%;
+    /* Declared after the animation shorthand, which resets animation-timeline */
+    animation-timeline: scroll(self x);
+  }
+
+  /* Horizontal edge-aware fade for overflowing Markdown tables (Live Preview & Reading View) */
+  :is(
+    .markdown-source-view.mod-cm6 .cm-table-widget,
+    .markdown-rendered .el-table
+  ) {
+    --eb-scroll-fade-size: 2rem;
+    --eb-scroll-fade-range: 2.5rem;
     scroll-padding-inline: var(--eb-scroll-fade-size);
     -webkit-mask-image: linear-gradient(
       to right,
