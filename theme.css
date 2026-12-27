@@ -83,8 +83,8 @@
   --eb-orange-700-rgb: 123, 55, 0;
   --eb-orange-800: #512500;
   --eb-orange-800-rgb: 81, 37, 0;
-  --eb-orange-850: #3b1b00;
-  --eb-orange-850-rgb: 59, 27, 0;
+  --eb-orange-850: #371f0c;
+  --eb-orange-850-rgb: 55, 31, 12;
   --eb-orange-900: #271200;
   --eb-orange-900-rgb: 39, 18, 0;
   --eb-orange-950: #140900;
@@ -139,8 +139,8 @@
   --eb-red-850-rgb: 140, 28, 28;
   --eb-red-900: #7f1d1d;
   --eb-red-900-rgb: 127, 29, 29;
-  --eb-red-950: #450a0a;
-  --eb-red-950-rgb: 69, 10, 10;
+  --eb-red-950: #3b1a19;
+  --eb-red-950-rgb: 59, 26, 25;
 
   /* Green (Success Scale) */
   --eb-green-50: #eefcee;
@@ -165,8 +165,8 @@
   --eb-green-850-rgb: 21, 81, 28;
   --eb-green-900: #14481a;
   --eb-green-900-rgb: 20, 72, 26;
-  --eb-green-950: #092a0d;
-  --eb-green-950-rgb: 9, 42, 13;
+  --eb-green-950: #142b15;
+  --eb-green-950-rgb: 20, 43, 21;
 
   /* Blue (Info & Note Scale) */
   --eb-blue-50: #eff6ff;
@@ -191,16 +191,16 @@
   --eb-blue-850-rgb: 26, 55, 142;
   --eb-blue-900: #172e6e;
   --eb-blue-900-rgb: 23, 46, 110;
-  --eb-blue-950: #0c1a40;
-  --eb-blue-950-rgb: 12, 26, 64;
+  --eb-blue-950: #162541;
+  --eb-blue-950-rgb: 22, 37, 65;
 
   /* Cyan (Tip & Abstract Scale) */
-  --eb-cyan-50: #ecfeff;
-  --eb-cyan-50-rgb: 236, 254, 255;
-  --eb-cyan-100: #cffafe;
-  --eb-cyan-100-rgb: 207, 250, 254;
-  --eb-cyan-200: #a5f3fc;
-  --eb-cyan-200-rgb: 165, 243, 252;
+  --eb-cyan-50: #eef6f7;
+  --eb-cyan-50-rgb: 238, 246, 247;
+  --eb-cyan-100: #dcecee;
+  --eb-cyan-100-rgb: 220, 236, 238;
+  --eb-cyan-200: #c6e2e6;
+  --eb-cyan-200-rgb: 198, 226, 230;
   --eb-cyan-300: #67e8f9;
   --eb-cyan-300-rgb: 103, 232, 249;
   --eb-cyan-400: #22d3ee;
@@ -243,8 +243,8 @@
   --eb-purple-850-rgb: 77, 29, 153;
   --eb-purple-900: #3f197d;
   --eb-purple-900-rgb: 63, 25, 125;
-  --eb-purple-950: #1f0c42;
-  --eb-purple-950-rgb: 31, 12, 66;
+  --eb-purple-950: #271f3f;
+  --eb-purple-950-rgb: 39, 31, 63;
 
   /* Typography Stacks (overridable in Obsidian Appearance settings) */
   --eb-font-display: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -380,20 +380,20 @@
   --eb-success-surface-rgb: 175, 238, 177;
   --eb-warning: var(--eb-orange-700);
   --eb-warning-rgb: 123, 55, 0;
-  --eb-warning-surface: var(--eb-orange-50);
-  --eb-warning-surface-rgb: 253, 237, 224;
+  --eb-warning-surface: var(--eb-orange-100);
+  --eb-warning-surface-rgb: 250, 218, 191;
   --eb-info: var(--eb-blue-700);
   --eb-info-rgb: 29, 78, 216;
-  --eb-info-surface: var(--eb-blue-100);
-  --eb-info-surface-rgb: 219, 234, 254;
+  --eb-info-surface: var(--eb-blue-200);
+  --eb-info-surface-rgb: 191, 219, 254;
   --eb-tip: var(--eb-cyan-800);
   --eb-tip-rgb: 21, 94, 117;
-  --eb-tip-surface: var(--eb-cyan-100);
-  --eb-tip-surface-rgb: 207, 250, 254;
+  --eb-tip-surface: var(--eb-cyan-200);
+  --eb-tip-surface-rgb: 198, 226, 230;
   --eb-example: var(--eb-purple-700);
   --eb-example-rgb: 109, 40, 217;
-  --eb-example-surface: var(--eb-purple-100);
-  --eb-example-surface-rgb: 237, 233, 254;
+  --eb-example-surface: var(--eb-purple-200);
+  --eb-example-surface-rgb: 221, 214, 254;
 
   /* Backdrop Scrim */
   --eb-scrim: color-mix(in srgb, var(--eb-black) 24%, transparent);
@@ -473,21 +473,21 @@ body.theme-light {
   --eb-danger: var(--eb-red-300);
   --eb-danger-rgb: 252, 165, 165;
   --eb-danger-surface: var(--eb-red-950);
-  --eb-danger-surface-rgb: 69, 10, 10;
+  --eb-danger-surface-rgb: 59, 26, 25;
   --eb-danger-border: var(--eb-red-700);
   --eb-danger-border-rgb: 185, 28, 28;
   --eb-success: var(--eb-green-300);
   --eb-success-rgb: 120, 226, 126;
   --eb-success-surface: var(--eb-green-950);
-  --eb-success-surface-rgb: 9, 42, 13;
+  --eb-success-surface-rgb: 20, 43, 21;
   --eb-warning: var(--eb-orange-200);
   --eb-warning-rgb: 242, 180, 130;
   --eb-warning-surface: var(--eb-orange-850);
-  --eb-warning-surface-rgb: 59, 27, 0;
+  --eb-warning-surface-rgb: 55, 31, 12;
   --eb-info: var(--eb-blue-300);
   --eb-info-rgb: 147, 197, 253;
   --eb-info-surface: var(--eb-blue-950);
-  --eb-info-surface-rgb: 12, 26, 64;
+  --eb-info-surface-rgb: 22, 37, 65;
   --eb-tip: var(--eb-cyan-300);
   --eb-tip-rgb: 103, 232, 249;
   --eb-tip-surface: var(--eb-cyan-950);
@@ -495,7 +495,7 @@ body.theme-light {
   --eb-example: var(--eb-purple-300);
   --eb-example-rgb: 196, 181, 253;
   --eb-example-surface: var(--eb-purple-950);
-  --eb-example-surface-rgb: 31, 12, 66;
+  --eb-example-surface-rgb: 39, 31, 63;
 
   /* Backdrop Scrim */
   --eb-scrim: color-mix(in srgb, var(--eb-black) 68%, transparent);
