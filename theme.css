@@ -930,6 +930,36 @@ body.theme-dark {
   text-wrap: balance;
 }
 
+/* Keep jumped-to headings clear of the 1.5rem (24px) top scroll fade in Reading View & Live Preview */
+.markdown-preview-section > div:not(.mod-ui) > :is(h1, h2, h3, h4, h5, h6) {
+  margin-block-start: 0;
+  padding-top: var(--eb-spacing-xxl);
+}
+
+.markdown-rendered :is(p, pre, table, ul, ol) + :is(h1, h2, h3, h4, h5, h6),
+.markdown-rendered div:is(.el-blockquote, .el-p, .el-pre, .el-table, .el-ul, .el-ol, .el-hr) + div > :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 0;
+  padding-top: var(--heading-spacing);
+}
+
+.markdown-rendered > .markdown-preview-section > .markdown-preview-pusher + div:not(.mod-ui) > :is(h1, h2, h3, h4, h5, h6),
+.markdown-rendered > .markdown-preview-section > .mod-ui + div:not(.mod-ui) > :is(h1, h2, h3, h4, h5, h6) {
+  padding-top: 0;
+}
+
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header {
+  padding-top: 1.75rem;
+}
+
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header + .cm-line.HyperMD-empty-line + .cm-line.HyperMD-header,
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header + .cm-line.HyperMD-header {
+  padding-top: var(--eb-spacing-xxl);
+}
+
+.markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header:first-child {
+  padding-top: 0;
+}
+
 .markdown-rendered :is(p, blockquote, li) {
   text-wrap: pretty;
 }
@@ -1607,13 +1637,13 @@ button,
     --eb-scroll-fade-start: 0px;
   }
   to {
-    --eb-scroll-fade-start: var(--eb-scroll-fade-size, 2.5rem);
+    --eb-scroll-fade-start: var(--eb-scroll-fade-start-size, var(--eb-scroll-fade-size, 2.5rem));
   }
 }
 
 @keyframes eb-scroll-fade-end {
   from {
-    --eb-scroll-fade-end: var(--eb-scroll-fade-size, 2.5rem);
+    --eb-scroll-fade-end: var(--eb-scroll-fade-end-size, var(--eb-scroll-fade-size, 2.5rem));
   }
   to {
     --eb-scroll-fade-end: 0px;
@@ -1639,13 +1669,14 @@ button,
     --eb-scroll-fade-range: 2.5rem;
   }
 
-  /* Canonical fade for main Markdown Live Preview / Source & Reading scrollers */
+  /* Asymmetric fade for main Markdown scrollers (tighter 1.5rem top so jumped headings stay legible) */
   :is(
     .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-source-view.mod-cm6 > .cm-editor > .cm-scroller,
     .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-reading-view > .markdown-preview-view
   ) {
-    --eb-scroll-fade-size: 2.5rem;
-    --eb-scroll-fade-range: 3rem;
+    --eb-scroll-fade-start-size: 1.5rem;
+    --eb-scroll-fade-end-size: 2.5rem;
+    --eb-scroll-fade-range: 2.5rem;
   }
 
   :is(
@@ -1659,7 +1690,7 @@ button,
     .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-source-view.mod-cm6 > .cm-editor > .cm-scroller,
     .workspace-leaf-content[data-type="markdown"] > .view-content > .markdown-reading-view > .markdown-preview-view
   ) {
-    scroll-padding-block: var(--eb-scroll-fade-size, 2.5rem);
+    scroll-padding-block: var(--eb-scroll-fade-start-size, var(--eb-scroll-fade-size, 2.5rem)) var(--eb-scroll-fade-end-size, var(--eb-scroll-fade-size, 2.5rem));
     -webkit-mask-image: linear-gradient(
       to bottom,
       transparent,
