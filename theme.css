@@ -1392,10 +1392,6 @@ select:focus-visible,
   outline-offset: 2px;
 }
 
-button.mod-cta {
-  border: 1px solid var(--eb-accent-border);
-}
-
 input[type="checkbox"]:checked {
   border-color: var(--eb-accent-border);
 }
