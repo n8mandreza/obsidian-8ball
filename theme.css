@@ -431,8 +431,8 @@ body.theme-light {
   --eb-fg-on-emphasis-rgb: 255, 255, 255;
   --eb-fg-on-accent: var(--eb-alabaster-950);
   --eb-fg-on-accent-rgb: 10, 12, 13;
-  --eb-fg-on-danger: var(--eb-red-300);
-  --eb-fg-on-danger-rgb: 252, 165, 165;
+  --eb-fg-on-danger: var(--eb-white);
+  --eb-fg-on-danger-rgb: 255, 255, 255;
   --eb-fg-accent: var(--eb-lime-300);
   --eb-fg-accent-rgb: 220, 255, 80;
   --eb-fg-highlight: var(--eb-lime-300);
@@ -467,8 +467,8 @@ body.theme-light {
   --eb-bg-accent-solid-rgb: 220, 255, 80;
   --eb-bg-accent-subtle: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
   --eb-bg-highlight: color-mix(in srgb, var(--eb-lime-300) 22%, transparent);
-  --eb-bg-danger-solid: var(--eb-red-950);
-  --eb-bg-danger-solid-rgb: 59, 26, 25;
+  --eb-bg-danger-solid: var(--eb-red-700);
+  --eb-bg-danger-solid-rgb: 185, 28, 28;
   --eb-bg-danger-subtle: var(--eb-red-950);
   --eb-bg-danger-subtle-rgb: 59, 26, 25;
   --eb-bg-success-subtle: var(--eb-green-950);
@@ -667,8 +667,8 @@ body.theme-dark {
   --background-modifier-border-focus: var(--eb-border-focus);
   --background-modifier-form-field: var(--eb-bg-subtle);
   --background-modifier-cover: var(--eb-scrim);
-  --background-modifier-error: var(--eb-fg-danger);
-  --background-modifier-error-hover: var(--eb-fg-danger);
+  --background-modifier-error: var(--eb-bg-danger-solid);
+  --background-modifier-error-hover: var(--eb-bg-danger-solid);
   --background-modifier-success: var(--eb-fg-success);
   --background-modifier-message: var(--eb-bg-emphasis);
 
