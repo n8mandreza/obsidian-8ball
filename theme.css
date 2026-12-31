@@ -344,8 +344,8 @@
   --eb-fg-subtle-rgb: 83, 100, 93;
   --eb-fg-on-emphasis: var(--eb-white);
   --eb-fg-on-emphasis-rgb: 255, 255, 255;
-  --eb-fg-on-accent: var(--eb-white);
-  --eb-fg-on-accent-rgb: 255, 255, 255;
+  --eb-fg-on-accent: var(--eb-alabaster-950);
+  --eb-fg-on-accent-rgb: 10, 12, 13;
 
   /* Borders */
   --eb-border-default: var(--eb-alabaster-300);
@@ -359,10 +359,12 @@
   /* Unified Accent, Highlight, Focus & Status */
   --eb-accent: var(--eb-lime-700);
   --eb-accent-rgb: 77, 97, 4;
-  --eb-accent-solid: var(--eb-lime-700);
-  --eb-accent-solid-rgb: 77, 97, 4;
-  --eb-accent-surface: var(--eb-lime-50);
-  --eb-accent-surface-rgb: 247, 255, 224;
+  --eb-accent-solid: var(--eb-lime-300);
+  --eb-accent-solid-rgb: 220, 255, 80;
+  --eb-accent-border: var(--eb-lime-700);
+  --eb-accent-border-rgb: 77, 97, 4;
+  --eb-accent-surface: var(--eb-lime-200);
+  --eb-accent-surface-rgb: 228, 255, 136;
   --eb-highlight-fg: var(--eb-lime-700);
   --eb-highlight-fg-rgb: 77, 97, 4;
   --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 55%, transparent);
@@ -464,6 +466,8 @@ body.theme-light {
   --eb-accent-rgb: 220, 255, 80;
   --eb-accent-solid: var(--eb-lime-300);
   --eb-accent-solid-rgb: 220, 255, 80;
+  --eb-accent-border: var(--eb-lime-300);
+  --eb-accent-border-rgb: 220, 255, 80;
   --eb-accent-surface: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
   --eb-highlight-fg: var(--eb-lime-300);
   --eb-highlight-fg-rgb: 220, 255, 80;
@@ -797,8 +801,8 @@ body.theme-light {
   --eb-obsidian-switch-track-hover: var(--eb-fg-muted);
   --eb-obsidian-switch-track-ring: transparent;
   --eb-obsidian-switch-track-ring-hover: transparent;
-  --eb-obsidian-switch-track-on: var(--interactive-accent);
-  --eb-obsidian-switch-track-on-hover: var(--interactive-accent-hover);
+  --eb-obsidian-switch-track-on: var(--eb-lime-700);
+  --eb-obsidian-switch-track-on-hover: color-mix(in srgb, var(--eb-lime-700) 86%, var(--eb-fg));
 }
 
 body.theme-dark {
@@ -839,6 +843,8 @@ body.theme-dark {
   --eb-accent-rgb: 192, 230, 46;
   --eb-accent-solid: var(--eb-lime-400);
   --eb-accent-solid-rgb: 192, 230, 46;
+  --eb-accent-border: var(--eb-lime-400);
+  --eb-accent-border-rgb: 192, 230, 46;
   --eb-accent-surface: color-mix(in srgb, var(--eb-lime-400) 14%, transparent);
   --eb-highlight-fg: var(--eb-lime-400);
   --eb-highlight-fg-rgb: 192, 230, 46;
@@ -1384,6 +1390,14 @@ select:focus-visible,
 :where(button, [role="button"], a, summary, .clickable-icon, input[type="checkbox"], input[type="radio"]):focus-visible {
   outline: 2px solid var(--eb-focus-ring);
   outline-offset: 2px;
+}
+
+button.mod-cta {
+  border: 1px solid var(--eb-accent-border);
+}
+
+input[type="checkbox"]:checked {
+  border-color: var(--eb-accent-border);
 }
 
 /* Accessible toggle switches (white thumb, WCAG 1.4.11 >= 3:1 across light & dark surfaces) */
