@@ -346,6 +346,8 @@
   --eb-fg-on-emphasis-rgb: 255, 255, 255;
   --eb-fg-on-accent: var(--eb-alabaster-950);
   --eb-fg-on-accent-rgb: 10, 12, 13;
+  --eb-fg-on-danger: var(--eb-white);
+  --eb-fg-on-danger-rgb: 255, 255, 255;
 
   /* Borders */
   --eb-border-default: var(--eb-alabaster-300);
@@ -372,6 +374,8 @@
   --eb-focus-ring-rgb: 77, 97, 4;
   --eb-danger: var(--eb-red-800);
   --eb-danger-rgb: 153, 27, 27;
+  --eb-danger-solid: var(--eb-red-700);
+  --eb-danger-solid-rgb: 185, 28, 28;
   --eb-danger-surface: var(--eb-red-200);
   --eb-danger-surface-rgb: 254, 202, 202;
   --eb-danger-border: var(--eb-red-300);
@@ -451,6 +455,8 @@ body.theme-light {
   --eb-fg-on-emphasis-rgb: 255, 255, 255;
   --eb-fg-on-accent: var(--eb-alabaster-950);
   --eb-fg-on-accent-rgb: 10, 12, 13;
+  --eb-fg-on-danger: var(--eb-red-300);
+  --eb-fg-on-danger-rgb: 252, 165, 165;
 
   /* Borders */
   --eb-border-default: var(--eb-alabaster-700);
@@ -476,6 +482,8 @@ body.theme-light {
   --eb-focus-ring-rgb: 220, 255, 80;
   --eb-danger: var(--eb-red-300);
   --eb-danger-rgb: 252, 165, 165;
+  --eb-danger-solid: var(--eb-red-950);
+  --eb-danger-solid-rgb: 59, 26, 25;
   --eb-danger-surface: var(--eb-red-950);
   --eb-danger-surface-rgb: 59, 26, 25;
   --eb-danger-border: var(--eb-red-700);
