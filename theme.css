@@ -315,27 +315,7 @@
 .theme-light {
   color-scheme: light;
 
-  /* Surfaces (monotonic elevation) */
-  --eb-surface-inset: var(--eb-alabaster-100);
-  --eb-surface-inset-rgb: 220, 224, 217;
-  --eb-surface-canvas: var(--eb-alabaster-50);
-  --eb-surface-canvas-rgb: 235, 237, 233;
-  --eb-surface-subtle: var(--eb-alabaster-100);
-  --eb-surface-subtle-rgb: 220, 224, 217;
-  --eb-surface-elevated: var(--eb-white);
-  --eb-surface-elevated-rgb: 255, 255, 255;
-  --eb-surface-emphasis: var(--eb-alabaster-800);
-  --eb-surface-emphasis-rgb: 41, 50, 50;
-  --eb-surface-indicator: var(--eb-alabaster-200);
-  --eb-surface-indicator-rgb: 189, 199, 186;
-
-  /* Glass Materials */
-  --eb-material-thin: color-mix(in srgb, var(--eb-white) 28%, transparent);
-  --eb-material-base: color-mix(in srgb, var(--eb-white) 40%, transparent);
-  --eb-material-thick: color-mix(in srgb, var(--eb-white) 54%, transparent);
-  --eb-material-elevated: color-mix(in srgb, var(--eb-white) 70%, transparent);
-
-  /* Foregrounds (WCAG AA >= 4.5:1 across canvas, subtle, and elevated) */
+  /* Foregrounds */
   --eb-fg: var(--eb-alabaster-950);
   --eb-fg-rgb: 10, 12, 13;
   --eb-fg-muted: var(--eb-alabaster-700);
@@ -348,61 +328,77 @@
   --eb-fg-on-accent-rgb: 10, 12, 13;
   --eb-fg-on-danger: var(--eb-white);
   --eb-fg-on-danger-rgb: 255, 255, 255;
+  --eb-fg-accent: var(--eb-lime-700);
+  --eb-fg-accent-rgb: 77, 97, 4;
+  --eb-fg-highlight: var(--eb-lime-700);
+  --eb-fg-highlight-rgb: 77, 97, 4;
+  --eb-fg-danger: var(--eb-red-800);
+  --eb-fg-danger-rgb: 153, 27, 27;
+  --eb-fg-success: var(--eb-green-800);
+  --eb-fg-success-rgb: 22, 90, 29;
+  --eb-fg-warning: var(--eb-orange-700);
+  --eb-fg-warning-rgb: 123, 55, 0;
+  --eb-fg-info: var(--eb-blue-700);
+  --eb-fg-info-rgb: 29, 78, 216;
+  --eb-fg-tip: var(--eb-cyan-800);
+  --eb-fg-tip-rgb: 21, 94, 117;
+  --eb-fg-example: var(--eb-purple-700);
+  --eb-fg-example-rgb: 109, 40, 217;
 
-  /* Borders */
+  /* Backgrounds */
+  --eb-bg-inset: var(--eb-alabaster-100);
+  --eb-bg-inset-rgb: 220, 224, 217;
+  --eb-bg-canvas: var(--eb-alabaster-50);
+  --eb-bg-canvas-rgb: 235, 237, 233;
+  --eb-bg-subtle: var(--eb-alabaster-100);
+  --eb-bg-subtle-rgb: 220, 224, 217;
+  --eb-bg-elevated: var(--eb-white);
+  --eb-bg-elevated-rgb: 255, 255, 255;
+  --eb-bg-emphasis: var(--eb-alabaster-800);
+  --eb-bg-emphasis-rgb: 41, 50, 50;
+  --eb-bg-indicator: var(--eb-alabaster-200);
+  --eb-bg-indicator-rgb: 189, 199, 186;
+  --eb-bg-accent-solid: var(--eb-lime-300);
+  --eb-bg-accent-solid-rgb: 220, 255, 80;
+  --eb-bg-accent-subtle: var(--eb-lime-200);
+  --eb-bg-accent-subtle-rgb: 228, 255, 136;
+  --eb-bg-highlight: color-mix(in srgb, var(--eb-lime-300) 55%, transparent);
+  --eb-bg-danger-solid: var(--eb-red-700);
+  --eb-bg-danger-solid-rgb: 185, 28, 28;
+  --eb-bg-danger-subtle: var(--eb-red-200);
+  --eb-bg-danger-subtle-rgb: 254, 202, 202;
+  --eb-bg-success-subtle: var(--eb-green-200);
+  --eb-bg-success-subtle-rgb: 175, 238, 177;
+  --eb-bg-warning-subtle: var(--eb-orange-100);
+  --eb-bg-warning-subtle-rgb: 250, 218, 191;
+  --eb-bg-info-subtle: var(--eb-blue-200);
+  --eb-bg-info-subtle-rgb: 191, 219, 254;
+  --eb-bg-tip-subtle: var(--eb-cyan-200);
+  --eb-bg-tip-subtle-rgb: 198, 226, 230;
+  --eb-bg-example-subtle: var(--eb-purple-200);
+  --eb-bg-example-subtle-rgb: 221, 214, 254;
+
+  /* Glass & Overlays */
+  --eb-material-thin: color-mix(in srgb, var(--eb-white) 28%, transparent);
+  --eb-material-base: color-mix(in srgb, var(--eb-white) 40%, transparent);
+  --eb-material-thick: color-mix(in srgb, var(--eb-white) 54%, transparent);
+  --eb-material-elevated: color-mix(in srgb, var(--eb-white) 70%, transparent);
+  --eb-scrim: color-mix(in srgb, var(--eb-black) 24%, transparent);
+
+  /* Borders & Focus */
   --eb-border-default: var(--eb-alabaster-300);
   --eb-border-default-rgb: 157, 174, 157;
   --eb-border-muted: var(--eb-alabaster-200);
   --eb-border-muted-rgb: 189, 199, 186;
   --eb-border-subtle: var(--eb-alabaster-100);
   --eb-border-subtle-rgb: 220, 224, 217;
-  --eb-image-outline: color-mix(in srgb, var(--eb-black) 10%, transparent);
-
-  /* Unified Accent, Highlight, Focus & Status */
-  --eb-accent: var(--eb-lime-700);
-  --eb-accent-rgb: 77, 97, 4;
-  --eb-accent-solid: var(--eb-lime-300);
-  --eb-accent-solid-rgb: 220, 255, 80;
-  --eb-accent-border: var(--eb-lime-700);
-  --eb-accent-border-rgb: 77, 97, 4;
-  --eb-accent-surface: var(--eb-lime-200);
-  --eb-accent-surface-rgb: 228, 255, 136;
-  --eb-highlight-fg: var(--eb-lime-700);
-  --eb-highlight-fg-rgb: 77, 97, 4;
-  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 55%, transparent);
-  --eb-focus-ring: var(--eb-lime-700);
-  --eb-focus-ring-rgb: 77, 97, 4;
-  --eb-danger: var(--eb-red-800);
-  --eb-danger-rgb: 153, 27, 27;
-  --eb-danger-solid: var(--eb-red-700);
-  --eb-danger-solid-rgb: 185, 28, 28;
-  --eb-danger-surface: var(--eb-red-200);
-  --eb-danger-surface-rgb: 254, 202, 202;
-  --eb-danger-border: var(--eb-red-300);
-  --eb-danger-border-rgb: 252, 165, 165;
-  --eb-success: var(--eb-green-800);
-  --eb-success-rgb: 22, 90, 29;
-  --eb-success-surface: var(--eb-green-200);
-  --eb-success-surface-rgb: 175, 238, 177;
-  --eb-warning: var(--eb-orange-700);
-  --eb-warning-rgb: 123, 55, 0;
-  --eb-warning-surface: var(--eb-orange-100);
-  --eb-warning-surface-rgb: 250, 218, 191;
-  --eb-info: var(--eb-blue-700);
-  --eb-info-rgb: 29, 78, 216;
-  --eb-info-surface: var(--eb-blue-200);
-  --eb-info-surface-rgb: 191, 219, 254;
-  --eb-tip: var(--eb-cyan-800);
-  --eb-tip-rgb: 21, 94, 117;
-  --eb-tip-surface: var(--eb-cyan-200);
-  --eb-tip-surface-rgb: 198, 226, 230;
-  --eb-example: var(--eb-purple-700);
-  --eb-example-rgb: 109, 40, 217;
-  --eb-example-surface: var(--eb-purple-200);
-  --eb-example-surface-rgb: 221, 214, 254;
-
-  /* Backdrop Scrim */
-  --eb-scrim: color-mix(in srgb, var(--eb-black) 24%, transparent);
+  --eb-border-image: color-mix(in srgb, var(--eb-black) 10%, transparent);
+  --eb-border-accent: var(--eb-lime-700);
+  --eb-border-accent-rgb: 77, 97, 4;
+  --eb-border-danger: var(--eb-red-300);
+  --eb-border-danger-rgb: 252, 165, 165;
+  --eb-border-focus: var(--eb-lime-700);
+  --eb-border-focus-rgb: 77, 97, 4;
 
   /* Shadows */
   --eb-shadow-sm: 0 1px 2px 0 color-mix(in srgb, var(--eb-alabaster-950) 8%, transparent);
@@ -424,27 +420,7 @@ body.theme-light {
 .theme-dark {
   color-scheme: dark;
 
-  /* Surfaces (monotonic elevation) */
-  --eb-surface-inset: var(--eb-black);
-  --eb-surface-inset-rgb: 0, 0, 0;
-  --eb-surface-canvas: var(--eb-alabaster-950);
-  --eb-surface-canvas-rgb: 10, 12, 13;
-  --eb-surface-subtle: var(--eb-alabaster-900);
-  --eb-surface-subtle-rgb: 20, 24, 25;
-  --eb-surface-elevated: var(--eb-alabaster-850);
-  --eb-surface-elevated-rgb: 30, 37, 37;
-  --eb-surface-emphasis: var(--eb-alabaster-700);
-  --eb-surface-emphasis-rgb: 62, 75, 72;
-  --eb-surface-indicator: var(--eb-alabaster-800);
-  --eb-surface-indicator-rgb: 41, 50, 50;
-
-  /* Glass Materials */
-  --eb-material-thin: color-mix(in srgb, var(--eb-alabaster-850) 32%, transparent);
-  --eb-material-base: color-mix(in srgb, var(--eb-alabaster-850) 44%, transparent);
-  --eb-material-thick: color-mix(in srgb, var(--eb-alabaster-850) 58%, transparent);
-  --eb-material-elevated: color-mix(in srgb, var(--eb-alabaster-850) 72%, transparent);
-
-  /* Foregrounds (WCAG AA >= 4.5:1 across canvas, subtle, and elevated) */
+  /* Foregrounds */
   --eb-fg: var(--eb-alabaster-100);
   --eb-fg-rgb: 220, 224, 217;
   --eb-fg-muted: var(--eb-alabaster-200);
@@ -457,60 +433,76 @@ body.theme-light {
   --eb-fg-on-accent-rgb: 10, 12, 13;
   --eb-fg-on-danger: var(--eb-red-300);
   --eb-fg-on-danger-rgb: 252, 165, 165;
+  --eb-fg-accent: var(--eb-lime-300);
+  --eb-fg-accent-rgb: 220, 255, 80;
+  --eb-fg-highlight: var(--eb-lime-300);
+  --eb-fg-highlight-rgb: 220, 255, 80;
+  --eb-fg-danger: var(--eb-red-300);
+  --eb-fg-danger-rgb: 252, 165, 165;
+  --eb-fg-success: var(--eb-green-300);
+  --eb-fg-success-rgb: 120, 226, 126;
+  --eb-fg-warning: var(--eb-orange-200);
+  --eb-fg-warning-rgb: 242, 180, 130;
+  --eb-fg-info: var(--eb-blue-300);
+  --eb-fg-info-rgb: 147, 197, 253;
+  --eb-fg-tip: var(--eb-cyan-300);
+  --eb-fg-tip-rgb: 103, 232, 249;
+  --eb-fg-example: var(--eb-purple-300);
+  --eb-fg-example-rgb: 196, 181, 253;
 
-  /* Borders */
+  /* Backgrounds */
+  --eb-bg-inset: var(--eb-black);
+  --eb-bg-inset-rgb: 0, 0, 0;
+  --eb-bg-canvas: var(--eb-alabaster-950);
+  --eb-bg-canvas-rgb: 10, 12, 13;
+  --eb-bg-subtle: var(--eb-alabaster-900);
+  --eb-bg-subtle-rgb: 20, 24, 25;
+  --eb-bg-elevated: var(--eb-alabaster-850);
+  --eb-bg-elevated-rgb: 30, 37, 37;
+  --eb-bg-emphasis: var(--eb-alabaster-700);
+  --eb-bg-emphasis-rgb: 62, 75, 72;
+  --eb-bg-indicator: var(--eb-alabaster-800);
+  --eb-bg-indicator-rgb: 41, 50, 50;
+  --eb-bg-accent-solid: var(--eb-lime-300);
+  --eb-bg-accent-solid-rgb: 220, 255, 80;
+  --eb-bg-accent-subtle: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
+  --eb-bg-highlight: color-mix(in srgb, var(--eb-lime-300) 22%, transparent);
+  --eb-bg-danger-solid: var(--eb-red-950);
+  --eb-bg-danger-solid-rgb: 59, 26, 25;
+  --eb-bg-danger-subtle: var(--eb-red-950);
+  --eb-bg-danger-subtle-rgb: 59, 26, 25;
+  --eb-bg-success-subtle: var(--eb-green-950);
+  --eb-bg-success-subtle-rgb: 20, 43, 21;
+  --eb-bg-warning-subtle: var(--eb-orange-850);
+  --eb-bg-warning-subtle-rgb: 55, 31, 12;
+  --eb-bg-info-subtle: var(--eb-blue-950);
+  --eb-bg-info-subtle-rgb: 22, 37, 65;
+  --eb-bg-tip-subtle: var(--eb-cyan-950);
+  --eb-bg-tip-subtle-rgb: 8, 41, 54;
+  --eb-bg-example-subtle: var(--eb-purple-950);
+  --eb-bg-example-subtle-rgb: 39, 31, 63;
+
+  /* Glass & Overlays */
+  --eb-material-thin: color-mix(in srgb, var(--eb-alabaster-850) 32%, transparent);
+  --eb-material-base: color-mix(in srgb, var(--eb-alabaster-850) 44%, transparent);
+  --eb-material-thick: color-mix(in srgb, var(--eb-alabaster-850) 58%, transparent);
+  --eb-material-elevated: color-mix(in srgb, var(--eb-alabaster-850) 72%, transparent);
+  --eb-scrim: color-mix(in srgb, var(--eb-black) 68%, transparent);
+
+  /* Borders & Focus */
   --eb-border-default: var(--eb-alabaster-700);
   --eb-border-default-rgb: 62, 75, 72;
   --eb-border-muted: var(--eb-alabaster-800);
   --eb-border-muted-rgb: 41, 50, 50;
   --eb-border-subtle: var(--eb-alabaster-900);
   --eb-border-subtle-rgb: 20, 24, 25;
-  --eb-image-outline: color-mix(in srgb, var(--eb-white) 10%, transparent);
-
-  /* Unified Accent, Highlight, Focus & Status */
-  --eb-accent: var(--eb-lime-300);
-  --eb-accent-rgb: 220, 255, 80;
-  --eb-accent-solid: var(--eb-lime-300);
-  --eb-accent-solid-rgb: 220, 255, 80;
-  --eb-accent-border: var(--eb-lime-300);
-  --eb-accent-border-rgb: 220, 255, 80;
-  --eb-accent-surface: color-mix(in srgb, var(--eb-lime-300) 15%, transparent);
-  --eb-highlight-fg: var(--eb-lime-300);
-  --eb-highlight-fg-rgb: 220, 255, 80;
-  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-300) 22%, transparent);
-  --eb-focus-ring: var(--eb-lime-300);
-  --eb-focus-ring-rgb: 220, 255, 80;
-  --eb-danger: var(--eb-red-300);
-  --eb-danger-rgb: 252, 165, 165;
-  --eb-danger-solid: var(--eb-red-950);
-  --eb-danger-solid-rgb: 59, 26, 25;
-  --eb-danger-surface: var(--eb-red-950);
-  --eb-danger-surface-rgb: 59, 26, 25;
-  --eb-danger-border: var(--eb-red-700);
-  --eb-danger-border-rgb: 185, 28, 28;
-  --eb-success: var(--eb-green-300);
-  --eb-success-rgb: 120, 226, 126;
-  --eb-success-surface: var(--eb-green-950);
-  --eb-success-surface-rgb: 20, 43, 21;
-  --eb-warning: var(--eb-orange-200);
-  --eb-warning-rgb: 242, 180, 130;
-  --eb-warning-surface: var(--eb-orange-850);
-  --eb-warning-surface-rgb: 55, 31, 12;
-  --eb-info: var(--eb-blue-300);
-  --eb-info-rgb: 147, 197, 253;
-  --eb-info-surface: var(--eb-blue-950);
-  --eb-info-surface-rgb: 22, 37, 65;
-  --eb-tip: var(--eb-cyan-300);
-  --eb-tip-rgb: 103, 232, 249;
-  --eb-tip-surface: var(--eb-cyan-950);
-  --eb-tip-surface-rgb: 8, 41, 54;
-  --eb-example: var(--eb-purple-300);
-  --eb-example-rgb: 196, 181, 253;
-  --eb-example-surface: var(--eb-purple-950);
-  --eb-example-surface-rgb: 39, 31, 63;
-
-  /* Backdrop Scrim */
-  --eb-scrim: color-mix(in srgb, var(--eb-black) 68%, transparent);
+  --eb-border-image: color-mix(in srgb, var(--eb-white) 10%, transparent);
+  --eb-border-accent: var(--eb-lime-300);
+  --eb-border-accent-rgb: 220, 255, 80;
+  --eb-border-danger: var(--eb-red-700);
+  --eb-border-danger-rgb: 185, 28, 28;
+  --eb-border-focus: var(--eb-lime-300);
+  --eb-border-focus-rgb: 220, 255, 80;
 
   /* Shadows */
   --eb-shadow-sm: 0 1px 2px 0 color-mix(in srgb, var(--eb-black) 36%, transparent);
@@ -657,10 +649,10 @@ body {
 body.theme-light,
 body.theme-dark {
   /* Monotonic Surface Elevation */
-  --background-primary: var(--eb-surface-canvas);
-  --background-primary-alt: var(--eb-surface-subtle);
-  --background-secondary: var(--eb-surface-canvas);
-  --background-secondary-alt: var(--eb-surface-subtle);
+  --background-primary: var(--eb-bg-canvas);
+  --background-primary-alt: var(--eb-bg-subtle);
+  --background-secondary: var(--eb-bg-canvas);
+  --background-secondary-alt: var(--eb-bg-subtle);
 
   /* Borderless chrome; translucent hairlines reserved for structural content cues */
   --eb-obsidian-hairline: color-mix(in srgb, var(--eb-fg) 8%, transparent);
@@ -668,39 +660,39 @@ body.theme-dark {
   --eb-obsidian-guide: color-mix(in srgb, var(--eb-fg) 6%, transparent);
   --eb-obsidian-guide-active: color-mix(in srgb, var(--eb-fg) 16%, transparent);
 
-  --background-modifier-hover: color-mix(in srgb, var(--eb-surface-indicator) 65%, transparent);
-  --background-modifier-active-hover: var(--eb-surface-indicator);
+  --background-modifier-hover: color-mix(in srgb, var(--eb-bg-indicator) 65%, transparent);
+  --background-modifier-active-hover: var(--eb-bg-indicator);
   --background-modifier-border: transparent;
   --background-modifier-border-hover: transparent;
-  --background-modifier-border-focus: var(--eb-focus-ring);
-  --background-modifier-form-field: var(--eb-surface-subtle);
+  --background-modifier-border-focus: var(--eb-border-focus);
+  --background-modifier-form-field: var(--eb-bg-subtle);
   --background-modifier-cover: var(--eb-scrim);
-  --background-modifier-error: var(--eb-danger);
-  --background-modifier-error-hover: var(--eb-danger);
-  --background-modifier-success: var(--eb-success);
-  --background-modifier-message: var(--eb-surface-emphasis);
+  --background-modifier-error: var(--eb-fg-danger);
+  --background-modifier-error-hover: var(--eb-fg-danger);
+  --background-modifier-success: var(--eb-fg-success);
+  --background-modifier-message: var(--eb-bg-emphasis);
 
   --divider-color: transparent;
   --divider-color-hover: var(--eb-obsidian-hairline-strong);
-  --code-background: var(--eb-surface-subtle);
+  --code-background: var(--eb-bg-subtle);
 
-  --ribbon-background: var(--eb-surface-canvas);
-  --ribbon-background-collapsed: var(--eb-surface-canvas);
-  --titlebar-background: var(--eb-surface-canvas);
-  --titlebar-background-focused: var(--eb-surface-canvas);
-  --tab-container-background: var(--eb-surface-canvas);
-  --sidebar-tab-container-background: var(--eb-surface-canvas);
-  --tab-background-active: var(--eb-surface-canvas);
-  --tab-inner-background-active: var(--eb-surface-subtle);
+  --ribbon-background: var(--eb-bg-canvas);
+  --ribbon-background-collapsed: var(--eb-bg-canvas);
+  --titlebar-background: var(--eb-bg-canvas);
+  --titlebar-background-focused: var(--eb-bg-canvas);
+  --tab-container-background: var(--eb-bg-canvas);
+  --sidebar-tab-container-background: var(--eb-bg-canvas);
+  --tab-background-active: var(--eb-bg-canvas);
+  --tab-inner-background-active: var(--eb-bg-subtle);
   --tab-text-color: var(--eb-fg-subtle);
   --tab-text-color-focused: var(--eb-fg-muted);
   --tab-text-color-focused-active: var(--eb-fg);
   --tab-outline-color: transparent;
   --tab-divider-color: transparent;
-  --nav-item-background-active: var(--eb-surface-elevated);
+  --nav-item-background-active: var(--eb-bg-elevated);
   --nav-item-color-active: var(--eb-fg);
   --nav-item-weight-active: 500;
-  --status-bar-background: var(--eb-surface-canvas);
+  --status-bar-background: var(--eb-bg-canvas);
   --status-bar-border-color: transparent;
   --nav-indentation-guide-color: var(--eb-obsidian-guide);
   --indentation-guide-color: var(--eb-obsidian-guide);
@@ -710,18 +702,18 @@ body.theme-dark {
   --blockquote-border-color: var(--eb-obsidian-hairline-strong);
 
   /* Bases Unified Canvas, Subheaders & Borderless Cards */
-  --bases-table-group-background: var(--eb-surface-canvas);
-  --bases-table-header-background: var(--eb-surface-canvas);
+  --bases-table-group-background: var(--eb-bg-canvas);
+  --bases-table-header-background: var(--eb-bg-canvas);
   --bases-table-header-color: var(--eb-fg-subtle);
   --bases-table-border-color: color-mix(in srgb, var(--eb-fg) 6%, transparent);
-  --bases-table-row-background-hover: color-mix(in srgb, var(--eb-surface-indicator) 35%, transparent);
+  --bases-table-row-background-hover: color-mix(in srgb, var(--eb-bg-indicator) 35%, transparent);
   --bases-group-heading-property-color: var(--eb-fg-subtle);
   --bases-group-heading-value-color: var(--eb-fg);
-  --bases-cards-background: var(--eb-surface-subtle);
+  --bases-cards-background: var(--eb-bg-subtle);
   --bases-cards-shadow: none;
   --bases-cards-shadow-hover: 0 0 0 1px var(--eb-obsidian-hairline-strong);
-  --bases-kanban-column-background: var(--eb-surface-subtle);
-  --bases-kanban-card-background: var(--eb-surface-elevated);
+  --bases-kanban-column-background: var(--eb-bg-subtle);
+  --bases-kanban-card-background: var(--eb-bg-elevated);
   --bases-kanban-card-shadow: var(--eb-shadow-sm);
   --bases-kanban-card-shadow-hover: var(--eb-shadow-md);
 
@@ -731,24 +723,24 @@ body.theme-dark {
   --text-faint: var(--eb-fg-subtle);
   --text-on-accent: var(--eb-fg-on-accent);
   --text-on-accent-inverted: var(--eb-fg);
-  --text-error: var(--eb-danger);
-  --text-warning: var(--eb-warning);
-  --text-success: var(--eb-success);
+  --text-error: var(--eb-fg-danger);
+  --text-warning: var(--eb-fg-warning);
+  --text-success: var(--eb-fg-success);
 
   /* Accent & Interactive States (overrides inline appearance.json accent) */
-  --color-accent: var(--eb-accent);
-  --color-accent-1: var(--eb-accent-solid);
-  --color-accent-2: color-mix(in srgb, var(--eb-accent-solid) 86%, var(--eb-fg-on-accent));
-  --interactive-normal: var(--eb-surface-subtle);
-  --interactive-hover: color-mix(in srgb, var(--eb-surface-indicator) 65%, transparent);
-  --interactive-accent: var(--eb-accent-solid);
-  --interactive-accent-hover: color-mix(in srgb, var(--eb-accent-solid) 88%, var(--eb-fg-on-accent));
-  --text-accent: var(--eb-accent);
-  --text-accent-hover: color-mix(in srgb, var(--eb-accent) 82%, var(--eb-fg));
-  --text-selection: var(--eb-highlight-bg);
-  --text-highlight-bg: var(--eb-highlight-bg);
-  --caret-color: var(--eb-accent);
-  --checkbox-color: var(--eb-accent-solid);
+  --color-accent: var(--eb-fg-accent);
+  --color-accent-1: var(--eb-bg-accent-solid);
+  --color-accent-2: color-mix(in srgb, var(--eb-bg-accent-solid) 86%, var(--eb-fg-on-accent));
+  --interactive-normal: var(--eb-bg-subtle);
+  --interactive-hover: color-mix(in srgb, var(--eb-bg-indicator) 65%, transparent);
+  --interactive-accent: var(--eb-bg-accent-solid);
+  --interactive-accent-hover: color-mix(in srgb, var(--eb-bg-accent-solid) 88%, var(--eb-fg-on-accent));
+  --text-accent: var(--eb-fg-accent);
+  --text-accent-hover: color-mix(in srgb, var(--eb-fg-accent) 82%, var(--eb-fg));
+  --text-selection: var(--eb-bg-highlight);
+  --text-highlight-bg: var(--eb-bg-highlight);
+  --caret-color: var(--eb-fg-accent);
+  --checkbox-color: var(--eb-bg-accent-solid);
   --checkbox-color-hover: var(--interactive-accent-hover);
   --checkbox-border-color: var(--eb-border-default);
   --checkbox-border-color-hover: var(--eb-fg-muted);
@@ -761,44 +753,44 @@ body.theme-dark {
   --slider-thumb-background: var(--eb-white);
   --slider-thumb-background-hover: var(--eb-white);
   --slider-thumb-shadow: var(--eb-shadow-sm);
-  --tab-text-color-focused-active-current: var(--eb-accent);
+  --tab-text-color-focused-active-current: var(--eb-fg-accent);
 
   /* Shadows */
   --shadow-s: var(--eb-shadow-sm);
   --shadow-l: var(--eb-shadow-lg);
 
   /* Extended Obsidian Colors Mapped to 8ball Semantic Tokens */
-  --color-red: var(--eb-danger);
-  --color-red-rgb: var(--eb-danger-rgb);
-  --color-orange: var(--eb-warning);
-  --color-orange-rgb: var(--eb-warning-rgb);
-  --color-yellow: var(--eb-accent);
-  --color-yellow-rgb: var(--eb-accent-rgb);
-  --color-green: var(--eb-success);
-  --color-green-rgb: var(--eb-success-rgb);
-  --color-cyan: var(--eb-tip);
-  --color-cyan-rgb: var(--eb-tip-rgb);
-  --color-blue: var(--eb-info);
-  --color-blue-rgb: var(--eb-info-rgb);
-  --color-purple: var(--eb-example);
-  --color-purple-rgb: var(--eb-example-rgb);
-  --color-pink: color-mix(in srgb, var(--eb-danger) 65%, var(--eb-example));
-  --color-pink-rgb: var(--eb-danger-rgb);
+  --color-red: var(--eb-fg-danger);
+  --color-red-rgb: var(--eb-fg-danger-rgb);
+  --color-orange: var(--eb-fg-warning);
+  --color-orange-rgb: var(--eb-fg-warning-rgb);
+  --color-yellow: var(--eb-fg-accent);
+  --color-yellow-rgb: var(--eb-fg-accent-rgb);
+  --color-green: var(--eb-fg-success);
+  --color-green-rgb: var(--eb-fg-success-rgb);
+  --color-cyan: var(--eb-fg-tip);
+  --color-cyan-rgb: var(--eb-fg-tip-rgb);
+  --color-blue: var(--eb-fg-info);
+  --color-blue-rgb: var(--eb-fg-info-rgb);
+  --color-purple: var(--eb-fg-example);
+  --color-purple-rgb: var(--eb-fg-example-rgb);
+  --color-pink: color-mix(in srgb, var(--eb-fg-danger) 65%, var(--eb-fg-example));
+  --color-pink-rgb: var(--eb-fg-danger-rgb);
 
   /* Semantic Callout RGB Anchors */
-  --callout-default: var(--eb-info-rgb);
-  --callout-info: var(--eb-info-rgb);
-  --callout-todo: var(--eb-info-rgb);
-  --callout-summary: var(--eb-tip-rgb);
-  --callout-tip: var(--eb-tip-rgb);
-  --callout-important: var(--eb-tip-rgb);
-  --callout-success: var(--eb-success-rgb);
-  --callout-question: var(--eb-warning-rgb);
-  --callout-warning: var(--eb-warning-rgb);
-  --callout-fail: var(--eb-danger-rgb);
-  --callout-error: var(--eb-danger-rgb);
-  --callout-bug: var(--eb-danger-rgb);
-  --callout-example: var(--eb-example-rgb);
+  --callout-default: var(--eb-fg-info-rgb);
+  --callout-info: var(--eb-fg-info-rgb);
+  --callout-todo: var(--eb-fg-info-rgb);
+  --callout-summary: var(--eb-fg-tip-rgb);
+  --callout-tip: var(--eb-fg-tip-rgb);
+  --callout-important: var(--eb-fg-tip-rgb);
+  --callout-success: var(--eb-fg-success-rgb);
+  --callout-question: var(--eb-fg-warning-rgb);
+  --callout-warning: var(--eb-fg-warning-rgb);
+  --callout-fail: var(--eb-fg-danger-rgb);
+  --callout-error: var(--eb-fg-danger-rgb);
+  --callout-bug: var(--eb-fg-danger-rgb);
+  --callout-example: var(--eb-fg-example-rgb);
   --callout-quote: var(--eb-fg-muted-rgb);
 }
 
@@ -815,18 +807,18 @@ body.theme-light {
 
 body.theme-dark {
   /* Lower-contrast dark reading palette (Obsidian-only; keeps Web/Apple tokens unchanged) */
-  --eb-surface-inset: var(--eb-alabaster-950);
-  --eb-surface-inset-rgb: 10, 12, 13;
-  --eb-surface-canvas: var(--eb-alabaster-900);
-  --eb-surface-canvas-rgb: 20, 24, 25;
-  --eb-surface-subtle: var(--eb-alabaster-850);
-  --eb-surface-subtle-rgb: 30, 37, 37;
-  --eb-surface-elevated: var(--eb-alabaster-800);
-  --eb-surface-elevated-rgb: 41, 50, 50;
-  --eb-surface-indicator: var(--eb-alabaster-700);
-  --eb-surface-indicator-rgb: 62, 75, 72;
-  --eb-surface-emphasis: var(--eb-alabaster-600);
-  --eb-surface-emphasis-rgb: 83, 100, 93;
+  --eb-bg-inset: var(--eb-alabaster-950);
+  --eb-bg-inset-rgb: 10, 12, 13;
+  --eb-bg-canvas: var(--eb-alabaster-900);
+  --eb-bg-canvas-rgb: 20, 24, 25;
+  --eb-bg-subtle: var(--eb-alabaster-850);
+  --eb-bg-subtle-rgb: 30, 37, 37;
+  --eb-bg-elevated: var(--eb-alabaster-800);
+  --eb-bg-elevated-rgb: 41, 50, 50;
+  --eb-bg-indicator: var(--eb-alabaster-700);
+  --eb-bg-indicator-rgb: 62, 75, 72;
+  --eb-bg-emphasis: var(--eb-alabaster-600);
+  --eb-bg-emphasis-rgb: 83, 100, 93;
 
   --eb-material-thin: color-mix(in srgb, var(--eb-alabaster-800) 32%, transparent);
   --eb-material-base: color-mix(in srgb, var(--eb-alabaster-800) 44%, transparent);
@@ -847,18 +839,18 @@ body.theme-dark {
   --eb-border-subtle: var(--eb-alabaster-850);
   --eb-border-subtle-rgb: 30, 37, 37;
 
-  --eb-accent: var(--eb-lime-400);
-  --eb-accent-rgb: 192, 230, 46;
-  --eb-accent-solid: var(--eb-lime-400);
-  --eb-accent-solid-rgb: 192, 230, 46;
-  --eb-accent-border: var(--eb-lime-400);
-  --eb-accent-border-rgb: 192, 230, 46;
-  --eb-accent-surface: color-mix(in srgb, var(--eb-lime-400) 14%, transparent);
-  --eb-highlight-fg: var(--eb-lime-400);
-  --eb-highlight-fg-rgb: 192, 230, 46;
-  --eb-highlight-bg: color-mix(in srgb, var(--eb-lime-400) 20%, transparent);
-  --eb-focus-ring: var(--eb-lime-400);
-  --eb-focus-ring-rgb: 192, 230, 46;
+  --eb-fg-accent: var(--eb-lime-400);
+  --eb-fg-accent-rgb: 192, 230, 46;
+  --eb-bg-accent-solid: var(--eb-lime-400);
+  --eb-bg-accent-solid-rgb: 192, 230, 46;
+  --eb-border-accent: var(--eb-lime-400);
+  --eb-border-accent-rgb: 192, 230, 46;
+  --eb-bg-accent-subtle: color-mix(in srgb, var(--eb-lime-400) 14%, transparent);
+  --eb-fg-highlight: var(--eb-lime-400);
+  --eb-fg-highlight-rgb: 192, 230, 46;
+  --eb-bg-highlight: color-mix(in srgb, var(--eb-lime-400) 20%, transparent);
+  --eb-border-focus: var(--eb-lime-400);
+  --eb-border-focus-rgb: 192, 230, 46;
 
   --accent-h: 72 !important;
   --accent-s: 79% !important;
@@ -867,12 +859,12 @@ body.theme-dark {
 
   --slider-thumb-border-width: 0px;
   --slider-thumb-border-color: transparent;
-  --eb-obsidian-switch-track: var(--eb-surface-elevated);
-  --eb-obsidian-switch-track-hover: var(--eb-surface-elevated);
+  --eb-obsidian-switch-track: var(--eb-bg-elevated);
+  --eb-obsidian-switch-track-hover: var(--eb-bg-elevated);
   --eb-obsidian-switch-track-ring: var(--eb-fg-subtle);
   --eb-obsidian-switch-track-ring-hover: var(--eb-fg-muted);
   --eb-obsidian-switch-track-on: var(--eb-lime-600);
-  --eb-obsidian-switch-track-on-hover: color-mix(in srgb, var(--eb-lime-600) 86%, var(--eb-accent-solid));
+  --eb-obsidian-switch-track-on-hover: color-mix(in srgb, var(--eb-lime-600) 86%, var(--eb-bg-accent-solid));
 }
 
 /* Base Neutral Scale Alignment (--color-base-00 .. --color-base-100) */
@@ -993,13 +985,13 @@ body.theme-dark {
 /* Opaque high-contrast selection matching 8ball Web ::selection */
 .markdown-rendered ::selection,
 .markdown-source-view.mod-cm6 ::selection {
-  background-color: var(--eb-accent-solid);
+  background-color: var(--eb-bg-accent-solid);
   color: var(--eb-fg-on-accent);
 }
 
 /* Markdown ==highlight== micro-craft (crisp fg lift + multi-line rounded fragments) */
 .markdown-rendered mark {
-  background-color: var(--eb-highlight-bg);
+  background-color: var(--eb-bg-highlight);
   color: var(--eb-fg);
   border-radius: var(--eb-radius-xs);
   padding: 0.05em 0.18em;
@@ -1044,13 +1036,13 @@ body.theme-dark {
 .markdown-rendered img,
 .markdown-source-view.mod-cm6 img {
   border-radius: var(--eb-radius-sm);
-  outline: 1px solid var(--eb-image-outline);
+  outline: 1px solid var(--eb-border-image);
   outline-offset: -1px;
 }
 
 /* Inline code & fenced code blocks (Live Preview + Reading View parity) */
 .markdown-rendered :not(pre) > code {
-  background-color: var(--eb-surface-subtle);
+  background-color: var(--eb-bg-subtle);
   border: none;
   border-radius: var(--eb-radius-xs);
   padding: 0.125rem 0.35rem;
@@ -1059,7 +1051,7 @@ body.theme-dark {
 }
 
 .markdown-rendered pre {
-  background-color: var(--eb-surface-subtle);
+  background-color: var(--eb-bg-subtle);
   border: none;
   border-radius: var(--eb-radius-md);
   margin-top: var(--eb-spacing-md);
@@ -1181,8 +1173,8 @@ li > .cm-embed-block:has(.callout) {
 
 /* Info / Note / Todo (Blue) */
 .callout:is([data-callout="note"], [data-callout="info"], [data-callout="todo"]) {
-  --eb-callout-fg: var(--eb-info);
-  background-color: var(--eb-info-surface);
+  --eb-callout-fg: var(--eb-fg-info);
+  background-color: var(--eb-bg-info-subtle);
 }
 
 /* Tip / Hint / Important / Summary / Abstract / TLDR (Cyan) */
@@ -1194,14 +1186,14 @@ li > .cm-embed-block:has(.callout) {
     [data-callout="abstract"],
     [data-callout="tldr"]
   ) {
-  --eb-callout-fg: var(--eb-tip);
-  background-color: var(--eb-tip-surface);
+  --eb-callout-fg: var(--eb-fg-tip);
+  background-color: var(--eb-bg-tip-subtle);
 }
 
 /* Success / Check / Done (Green) */
 .callout:is([data-callout="success"], [data-callout="check"], [data-callout="done"]) {
-  --eb-callout-fg: var(--eb-success);
-  background-color: var(--eb-success-surface);
+  --eb-callout-fg: var(--eb-fg-success);
+  background-color: var(--eb-bg-success-subtle);
 }
 
 /* Warning / Caution / Attention / Question / Help / FAQ (Orange) */
@@ -1213,8 +1205,8 @@ li > .cm-embed-block:has(.callout) {
     [data-callout="help"],
     [data-callout="faq"]
   ) {
-  --eb-callout-fg: var(--eb-warning);
-  background-color: var(--eb-warning-surface);
+  --eb-callout-fg: var(--eb-fg-warning);
+  background-color: var(--eb-bg-warning-subtle);
 }
 
 /* Failure / Fail / Missing / Danger / Error / Bug (Red) */
@@ -1226,28 +1218,28 @@ li > .cm-embed-block:has(.callout) {
     [data-callout="error"],
     [data-callout="bug"]
   ) {
-  --eb-callout-fg: var(--eb-danger);
-  background-color: var(--eb-danger-surface);
+  --eb-callout-fg: var(--eb-fg-danger);
+  background-color: var(--eb-bg-danger-subtle);
 }
 
 /* Example (Purple) */
 .callout[data-callout="example"] {
-  --eb-callout-fg: var(--eb-example);
-  background-color: var(--eb-example-surface);
+  --eb-callout-fg: var(--eb-fg-example);
+  background-color: var(--eb-bg-example-subtle);
 }
 
 /* Quote / Cite (Alabaster Subtle) */
 .callout:is([data-callout="quote"], [data-callout="cite"]) {
   --eb-callout-fg: var(--eb-fg-muted);
-  background-color: var(--eb-surface-subtle);
+  background-color: var(--eb-bg-subtle);
 }
 
 .callout-title {
-  color: var(--eb-callout-fg, var(--eb-info));
+  color: var(--eb-callout-fg, var(--eb-fg-info));
 }
 
 .callout-icon .svg-icon {
-  color: var(--eb-callout-fg, var(--eb-info));
+  color: var(--eb-callout-fg, var(--eb-fg-info));
 }
 
 /* ---------------------------------------------------------------------------
@@ -1289,7 +1281,7 @@ li > .cm-embed-block:has(.callout) {
 }
 
 .prompt input.prompt-input {
-  background-color: var(--eb-surface-subtle);
+  background-color: var(--eb-bg-subtle);
   border: 1px solid transparent;
   border-radius: var(--eb-radius-sm);
   padding: var(--eb-spacing-sm) var(--eb-spacing-md);
@@ -1376,7 +1368,7 @@ li > .cm-embed-block:has(.callout) {
 }
 
 .tooltip {
-  background-color: var(--eb-surface-emphasis);
+  background-color: var(--eb-bg-emphasis);
   color: var(--eb-fg-on-emphasis);
   border-radius: var(--eb-radius-sm);
   box-shadow: var(--eb-shadow-md);
@@ -1391,17 +1383,17 @@ textarea:focus-visible,
 select:focus-visible,
 .search-input-container input:focus-visible {
   outline: none;
-  border-color: var(--eb-focus-ring);
-  box-shadow: inset 0 0 0 1px var(--eb-focus-ring);
+  border-color: var(--eb-border-focus);
+  box-shadow: inset 0 0 0 1px var(--eb-border-focus);
 }
 
 :where(button, [role="button"], a, summary, .clickable-icon, input[type="checkbox"], input[type="radio"]):focus-visible {
-  outline: 2px solid var(--eb-focus-ring);
+  outline: 2px solid var(--eb-border-focus);
   outline-offset: 2px;
 }
 
 input[type="checkbox"]:checked {
-  border-color: var(--eb-accent-border);
+  border-color: var(--eb-border-accent);
 }
 
 /* Accessible toggle switches (white thumb, WCAG 1.4.11 >= 3:1 across light & dark surfaces) */
@@ -1430,7 +1422,7 @@ input[type="checkbox"]:checked {
 
 .checkbox-container:focus-visible,
 .modal .checkbox-container:focus-visible {
-  outline: 2px solid var(--eb-focus-ring);
+  outline: 2px solid var(--eb-border-focus);
   outline-offset: 2px;
 }
 
@@ -1556,7 +1548,7 @@ button,
 }
 
 .graph-view.color-fill-highlight {
-  color: var(--eb-accent);
+  color: var(--eb-fg-accent);
 }
 
 .graph-view.color-line {
@@ -1564,7 +1556,7 @@ button,
 }
 
 .graph-view.color-line-highlight {
-  color: var(--eb-accent);
+  color: var(--eb-fg-accent);
 }
 
 .graph-view.color-text {
@@ -1578,9 +1570,9 @@ button,
 
 .bases-table-container .bases-tbody {
   --link-color: var(--eb-fg);
-  --link-color-hover: var(--eb-accent);
+  --link-color-hover: var(--eb-fg-accent);
   --link-external-color: var(--eb-fg);
-  --link-external-color-hover: var(--eb-accent);
+  --link-external-color-hover: var(--eb-fg-accent);
   box-shadow: none;
 }
 
@@ -1593,7 +1585,7 @@ button,
 }
 
 .bases-table-container .bases-tbody .multi-select-pill {
-  background-color: var(--eb-surface-subtle);
+  background-color: var(--eb-bg-subtle);
   color: var(--eb-fg-muted);
   border: none;
   border-radius: var(--eb-radius-xs);
